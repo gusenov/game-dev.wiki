@@ -1,0 +1,3 @@
+- [Kenney • free game assets (sprites, 3D models and sound effects)](https://kenney.nl/)
+- [Quaternius • Free Game Assets](https://quaternius.com/)
+- [OpenGameArt.org](https://opengameart.org/)
