@@ -1,0 +1,6 @@
+- Persistence, serialization
+- Undo / Redo
+- Cut / Copy / Paste
+- Multi-select
+- Templates, prefabs
+- Focus
