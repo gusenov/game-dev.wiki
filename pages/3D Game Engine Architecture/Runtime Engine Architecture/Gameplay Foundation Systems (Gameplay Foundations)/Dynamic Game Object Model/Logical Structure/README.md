@@ -1,0 +1,97 @@
+```
+- // геометрические примитивы:
+   - Box
+      - Variables
+         - Number
+         - Boolean
+         - Object
+         - Tag
+   - Capsule
+   - Cylinder
+   - Cone
+   - Plane
+   - Sphere
+   - Torus
+   - Wedge
+- Game Flow
+- State Machine
+- // только таймлайн || таймлайн с триггерами
+   - Animation  // только таймлайн
+      - Timeline
+         - Object
+            - // любой объект со сцены
+               - Tags
+                  - // теги назначенные объекту (почему только объекту?)
+               - Variables  // переменные принадлежащие объекту
+                  - Tag
+                  - Object
+            - // синглтоны:
+               - Sun
+               - Sky
+            - Tags
+               - // любой тег
+         - Sound
+            - Audio Track
+         - Local Variable
+            - Boolean
+            - Number
+            - Object
+         - Inserted Animation
+            - Animation Track
+   - Animation and Trigger  // таймлайн с триггерами
+      - Triggers
+         - On Launch Scene
+         - Key
+            - Down
+            - Pressed
+            - Up
+         - Collision
+            - Started
+            - Continue
+            - Ended
+            - No
+         - Animation
+            - Start
+            - Stop
+            - Continue
+         - State Machine State
+            - Start
+            - Stop
+            - Continue
+         - Comparison
+            - Result is True
+               - Started
+                  - =
+                  - ≠
+                  - >
+                  - ≥
+                  - <
+                  - ≤
+               - Continue
+                  - =
+                  - ≠
+                  - >
+                  - ≥
+                  - <
+                  - ≤
+               - Ended
+                  - =
+                  - ≠
+                  - >
+                  - ≥
+                  - <
+                  - ≤
+            - Result is False
+- Trigger
+- Collider
+- // светильники:
+   - Spot Light
+   - Point Light
+- Speaker
+- Paint Group
+- // синглтоны:
+- Gravity
+- Sky
+- Sun
+- Fog
+```
