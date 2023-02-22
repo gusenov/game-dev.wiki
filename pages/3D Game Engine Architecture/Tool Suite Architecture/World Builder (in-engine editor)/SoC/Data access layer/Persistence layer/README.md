@@ -1,0 +1,1 @@
+[Any software layer that makes it easier for a program to persist its state is generically called a persistence layer. Most persistence layers will not achieve persistence directly but will use an underlying database management system.](https://en.wikipedia.org/wiki/Persistence_(computer_science)#Persistence_layers)
