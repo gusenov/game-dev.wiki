@@ -1,0 +1,27 @@
+| Looping | Duration | Playhead | Δ мс | Points [{Δ, Playhead}]              | Test                                                                                                 | Comment |
+| ------- | -------- | -------- | ---- | ----------------------------------- | ---------------------------------------------------------------------------------------------------- | ------- |
+| NO	  | 0	     | 0	    | 0    | [{0,0}]                             | **can_rebuild_route_with_zero_duration_and_**zero_delta_and_without_looping                          | ”Прыжок на месте”. Если нас явно просят продвинуться на 0, т.е. остаться на месте, то просто проигрываем текущую позицию. |
+| YES	  | 0	     | 0	    | 0    | [{0,0}]                             | **can_rebuild_route_with_zero_duration_and_**zero_delta_and_with_looping                             | ”Прыжок на месте”. |
+| NO	  | 0	     | 0	    | 203  | [] or [{0,0}]                       | **can_rebuild_route_with_zero_duration_and_**non_zero_delta_and_without_looping                      | Нулевая длина, курсор в нулевой позиции, повтор выключен. Продвигаться вперед на 203 некуда. Поэтому Points = []. Плохо, что ни разу не воспроизводится. Однако в других случаях с ненулевой длиной, когда (Δ > оставшегося duration) мы упираемся в конец, если нет повтора. |
+| YES	  | 0	     | 0	    | 698  | [{0,0}]                             | **can_rebuild_route_with_zero_duration_and_**non_zero_delta_and_with_looping                         | Нулевая длина, курсор в нулевой позиции, повтор включен. *Сколько раз должна повториться анимация нулевой длины, если прошло 698 мс?* Минимум 1 раз точно должна. |
+|         |          |          |      |                                     |                                                                                                      | |
+| NO	  | 256	     | 0	    | 0    | [{0,0}]                             | **can_rebuild_route_in_the_beginning_with_non_zero_duration_and_**zero_delta_and_without_looping     | ”Прыжок на месте”. |
+| YES	  | 605	     | 0	    | 0    | [{0,0}]                             | **can_rebuild_route_in_the_beginning_with_non_zero_duration_and_**zero_delta_and_with_looping        | ”Прыжок на месте”. |
+| NO	  | 355	     | 0	    | 117  | [{117,117}]                         | **can_rebuild_route_in_the_beginning_with_non_zero_duration_and_**non_zero_delta_and_without_looping | |
+| NO	  | 355	     | 0	    | 684  | [{355,355}]                         |                                                                                                      | |
+| YES	  | 663	     | 0	    | 845  | [{663,663},{845-663,845-663}]       | **can_rebuild_route_in_the_beginning_with_non_zero_duration_and_**non_zero_delta_and_with_looping    | |
+| YES	  | 663	     | 0	    | 235  | [{235,235}]                         |                                                                                                      | |
+|         |          |          |      |                                     |                                                                                                      | |
+| NO	  | 458	     | 113	    | 0    | [{0,113}]                           | **can_rebuild_route_in_the_middle_with_non_zero_duration_and_**zero_delta_and_without_looping        | ”Прыжок на месте”. |
+| YES	  | 367	     | 42	    | 0    | [{0,42}]                            | **can_rebuild_route_in_the_middle_with_non_zero_duration_and_**zero_delta_and_with_looping           | ”Прыжок на месте”. |
+| NO	  | 632	     | 358	    | 596  | [{632-358,632}]                     | **can_rebuild_route_in_the_middle_with_non_zero_duration_and_**non_zero_delta_and_without_looping    | |
+| NO	  | 632	     | 477	    | 3    | [{3,480}]                           |                                                                                                      | |
+| YES	  | 355	     | 167	    | 893  | [{355-167,355},{355,355},{350,350}] | **can_rebuild_route_in_the_middle_with_non_zero_duration_and_**non_zero_delta_and_with_looping       | |
+| YES	  | 355	     | 253	    | 28   | [{28,253+28}]                       |                                                                                                      | |
+|         |          |          |      |                                     |                                                                                                      | |
+| NO	  | 770	     | 770	    | 0    | [{0,770}]                           | **can_rebuild_route_at_the_end_with_non_zero_duration_and_**zero_delta_and_without_looping           | ”Прыжок на месте”. |
+| YES	  | 806	     | 806	    | 0    | [{0,806}]                           | **can_rebuild_route_at_the_end_with_non_zero_duration_and_**zero_delta_and_with_looping              | ”Прыжок на месте”. |
+| NO	  | 488	     | 488	    | 368  | []                                  | **can_rebuild_route_at_the_end_with_non_zero_duration_and_**non_zero_delta_and_without_looping       | До до конца, продвигаться больше некуда. Повтор выключен - зайти на второй круг нельзя. |
+| YES	  | 132	     | 132	    | 25   | [{25,25}]                           | **can_rebuild_route_at_the_end_with_non_zero_duration_and_**non_zero_delta_and_with_looping          | |
+
+Наблюдение: Во всех случаях когда Duration = 0 и Playhead = 0, независимо от Δ и повтора, Points = [{0,0}]. В этом есть смысл потому что воспроизвести то надо.
