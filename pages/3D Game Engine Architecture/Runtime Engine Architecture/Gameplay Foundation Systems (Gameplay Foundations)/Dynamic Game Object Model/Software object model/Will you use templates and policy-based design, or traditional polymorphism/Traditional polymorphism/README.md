@@ -1,0 +1,3 @@
+# Traditional polymorphism
+
+Классический полиморфизм
