@@ -95,3 +95,12 @@
 - Sun
 - Fog
 ```
+
+# [Logical Structure](Logical Structure (Freeplane).mm) ([Freeplane](https://docs.freeplane.org/))
+
+Легенда:
+
+- ```:Nice:``` - виды
+- ```:pie:``` - составляющие
+- ```:Forward:``` - действия
+- ```[]``` - много
