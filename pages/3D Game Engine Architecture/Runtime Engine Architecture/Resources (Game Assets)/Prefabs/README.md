@@ -1,1 +1,2 @@
 - [Поиск ID для вставки в префаб](FindInsertionId)
+- [Перемещение внутреннего объекта префаба имеющего ссылку на этот префаб во вложенный префаб](MoveObjFromTplWithRefOnTplIntoInnerTpl)
