@@ -1,0 +1,2 @@
+- [Перемещение внутреннего объекта префаба имеющего ссылку на этот префаб во вложенный префаб](MoveObjFromTplWithRefOnTplIntoInnerTpl)
+- [Перемещение объекта внутренного префаба имеющего ссылку на этот префаб во вложенный префаб или внешний префаб](MoveObjFromInnerTplWithRefOnTplIntoInnerOrOuterTpl)
