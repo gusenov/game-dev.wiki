@@ -1,3 +1,4 @@
 - [Поиск ID для вставки в префаб](FindInsertionId)
 - [Перемещение](Move)
 - [Буфер обмена](Clipboard)
+- [Анимация](Animation)
