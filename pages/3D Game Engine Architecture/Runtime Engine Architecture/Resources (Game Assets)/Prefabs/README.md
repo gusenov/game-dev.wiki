@@ -1,4 +1,5 @@
 - [Поиск ID для вставки в префаб](FindInsertionId)
+- [Предопределённый идентификаторы][PredefinedIDs]
 - [Перемещение](Move)
 - [Буфер обмена](Clipboard)
 - [Анимация](Animation)
