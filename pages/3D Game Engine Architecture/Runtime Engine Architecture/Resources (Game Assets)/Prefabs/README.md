@@ -3,3 +3,4 @@
 - [Перемещение](Move)
 - [Буфер обмена](Clipboard)
 - [Анимация](Animation)
+- [Посещение префаба через инстанс](VisitPrefabByInstance)
