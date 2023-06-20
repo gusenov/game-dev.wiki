@@ -11,6 +11,8 @@
 
 - [Core Systems (ядро системы)]()
 
+- [Resources (Game Assets)]()
+
 
 - [Rendering Engine]()
 
@@ -29,3 +31,5 @@
 - [Gameplay Foundation Systems (Gameplay Foundations)]()
 
 - [Game-Specific Subsystems]()
+
+![Game Engine Architecture](fig-runtime-arch.jpeg)
