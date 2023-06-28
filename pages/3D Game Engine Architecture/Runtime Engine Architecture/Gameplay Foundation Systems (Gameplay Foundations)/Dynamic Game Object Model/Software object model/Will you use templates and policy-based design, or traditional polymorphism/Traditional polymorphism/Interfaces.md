@@ -1,0 +1,26 @@
+Есть интерфейсы, которые
+
+- представляют собой предметную область
+   - ```ITrack```, ```IClip```
+   - ```ITrigger```
+- утилитарные
+   - ```IStringable```
+   - ```IRestorable```
+   - ```ICloneable```
+   - ```ILoadable```
+   - ```IStartable```
+   - ```ICacheable```
+   - ```IAvailable```
+   - ```IOwnable```
+   - ```IControllable```
+   - ```IFunctionable```
+   - ```ILoggable```
+   - ```IMappable```
+   - ```ISynchronizable```
+   - ```IEquatable```
+   - ```ILockable```
+   - ```IPoolable```
+   - ```IPrioritable```
+   - ```IRecognizable```
+- контейнерные
+   - ```ITriggerable```, как набор триггеров (Может его имплементировать: тест перехода машины состояний, таймлайн. Поэтому этот интерфейс не должен реализовывать например ```IStringable``` чтобы не было конфликтов.)
