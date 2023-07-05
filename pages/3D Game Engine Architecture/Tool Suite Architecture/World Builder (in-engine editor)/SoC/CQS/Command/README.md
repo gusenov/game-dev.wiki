@@ -1,1 +1,2 @@
 - [Разнообразие команд](Diversity.md)
+- [Уведомления](Notifications.md)
