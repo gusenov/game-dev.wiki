@@ -43,4 +43,31 @@ Rename variable A to B in instance # 1 of prefab # 0.
 Variables hosts IDs: 1, 2, 3.
 For every node, if mapping has host ID as value, then visit resource and pass key.
 If formula has key, then rename fragment.
+
+
+
+
+Исходные условия:
+
+Анимация в родительском префабе ссылается на объект в дочернем:
+
+- Instance # 1 of Prefab # 11
+   - Animation # 2 has link to variable on host # 4
+      - Instance # 3 of Prefab # 33
+         - Host # 4 of Variable
+
+Анимация в дочернем префабе ссылается на переменную объекта в родительском:
+
+- Instance # 1 of Prefab # 11
+   - Host # 4 of Variable
+      - Instance # 3 of Prefab # 33
+         - Animation # 2 has link to variable on host # 4
+
+Ход алгоритма для обоих случаев:
+
+Переименовываем переменную у объекта # 4.
+Он тут один (без клонов), поэтому список хостов будет: [4].
+Обходя дерево в маппинге компонента анимации в объекте # 2 найдем значение 4 по ключу K.
+Значит запоминаем ключ K, посещаем ресурс анимации, находим в нем K и меняем имя переменной в формуле.
+
 ```
