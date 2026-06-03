@@ -668,6 +668,7 @@
       - [Логика разрушения блоков](https://habr.com/ru/articles/985238/)
    - [Minecraft: история длиной в 16 (уже 17) лет](https://habr.com/ru/companies/timeweb/articles/986088/)
 - iXBT / [Энтузиаст запустил cамый маленький в мире сервер Minecraft на микроконтроллере за 1$](https://www.ixbt.com/live/games/entuziast-zapustil-camyy-malenkiy-v-mire-server-minecraft-na-mikrokontrollere-za-1.html)
+- SHAZOO.ru / [Claude воссоздал Minecraft за 10 долларов с первой попытки](https://shazoo.ru/2026/05/31/184845/claude-vossozdal-minecraft-za-10-dollarov-s-pervoi-popytki)
 
 # KZ
 
@@ -768,3 +769,7 @@
 # Wordle
 
 - Real Python / [Create a Python Wordle Clone With Rich](https://realpython.com/courses/python-wordle-clone/)
+
+# Quantum
+
+- 3ДНьюс / [Выпущена первая в мире игра для квантового компьютера — квантовый гейминг может попробовать каждый](https://3dnews.ru/1142641/poyavilas-pervaya-v-mire-igra-dlya-kvantovogo-kompyutera-kvantoviy-geyming-moget-poprobovat-kagdiy)  *30.05.2026*
