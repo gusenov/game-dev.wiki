@@ -214,28 +214,8 @@
    - [Construction and management simulation](https://en.wikipedia.org/wiki/Construction_and_management_simulation)
       - [Симулятор строительства и управления](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B0_%D0%B8_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F)
 
-### Dwarf Fortress
-
-- Wikipedia
-   - [Dwarf Fortress](https://en.wikipedia.org/wiki/Dwarf_Fortress)  *is a construction and management simulation and roguelike indie video game*
-- [**Getting Started with Dwarf Fortress**](https://www.oreilly.com/library/view/getting-started-with/9781449339791/) by *Peter Tyson* - 248 pages
-- DTF
-   - [700.000 строк кода и 20 лет разработки Dwarf Fortress | Интервью Тарна Адамса](https://dtf.ru/gamedev/953228-700-000-strok-koda-i-20-let-razrabotki-dwarf-fortress-intervyu-tarna-adamsa)
-- [iXBT.games / Создатели Dwarf Fortress стали миллионерами спустя 20 лет разработки. Игра недавно вышла в Steam](https://ixbt.games/news/2022/12/13/sozdateli-dwarf-fortress-stali-millionerami-spustya-20-let-razrabotki-igry-nedavno-vysla-v-steam.html)
-- [reddit.com/r/dwarffortress](https://www.reddit.com/r/dwarffortress/)
-
-### [Factorio](https://www.factorio.com/)
-
-- [Blog](https://factorio.com/blog/)
-   - [Friday Facts #421 - Optimizations 2.0](https://factorio.com/blog/post/fff-421)
-      - Хабр / [Factorio: оптимизации 2.0](https://habr.com/ru/companies/ruvds/articles/833892/)
-- Wikipedia
-   - [Factorio](https://en.wikipedia.org/wiki/Factorio)
-- iXBT / [Для Factorio переписали движок генерации мира. Инструменты моддера могут ускорить работу с планетами в 10 раз](https://ixbt.games/news/2023/12/30/dlya-factorio-perepisali-dvizok-generacii-mira-instrumenty-moddera-mogut-uskorit-rabotu-s-planetami-.html)  *2023/12/30*
-- 4PDA.to / [На завод. Factorio установила новый Steam-рекорд после выхода DLC](https://4pda.to/2024/10/23/434237/na_zavod_factorio_ustanovila_novyj_steam_rekord_posle_vykhoda_dlc/)  *23.10.24*
-- iXBT
-   - [Продажи Factorio Space Age за четыре дня превзошли самые смелые ожидания разработчиков. Запустили «Галактику славы» с достижениями фанатов](https://ixbt.games/news/2024/10/25/prodazi-factorio-space-age-za-cetyre-dnya-prevzosli-samye-smelye-ozidaniya-razraboctikov.html)  *2024/10/25*
-   - [Factorio бьёт собственные рекорды популярности в Steam. Игра попала в топ-5 категории «автоматизация» после релиза DLC Space Age](https://ixbt.games/news/2024/10/28/factorio-byot-sobstvennye-rekordy-populyarnosti-igra-popala-v-top-5-kategorii-avtomatizaciya-posle-r.html)  *2024/10/28*
+- [Dwarf Fortress](games/Dwarf%20Fortress.md)
+- [Factorio](games/Factorio.md)
 
 ## Life simulation
 
@@ -329,18 +309,7 @@
    - [Как мы написали самый¹ быстрый 2.5D шутерный движок за историю человечества и как он работает](https://habr.com/ru/articles/904680/)
 - YouTube / [(COMPLETE) How to Make a Shooter Game in Scratch](https://www.youtube.com/playlist?list=PLYXukbXFJeKumTPNnFQGjryeJ-ZboM3gU)
 
-### Counter Strike
-
-- Спорт-Экспресс / [Топ-5 упражнений для игроков в Counter-Strike: как тренировать реакцию](https://www.sport-express.net/cybersport/esports/reviews/top-5-uprazhneniy-dlya-igrokov-v-counter-strike-kak-trenirovat-reakciyu-2316887/)
-- iXBT
-   - [Counter Strike, развитие всегда в неправильном направлении](https://www.ixbt.com/live/games/counter-strike-razvitie-vsegda-v-nepravilnom-napravlenii.html)
-   - [Один из создателей Counter-Strike рад тому, что они продали игру Valve: «Они проделали большую работу по сохранению наследия»](https://www.ixbt.com/live/games/odin-iz-sozdateley-counter-strike-rad-tomu-chto-oni-prodali-igru-valve-oni-prodelali-bolshuyu-rabotu-po-sohraneniyu-naslediya.html)
-   - [Counter-Strike, но с 10 FPS на RTX 3090. Представлен ИИ, генерирующий игровой процесс шутера Valve](https://ixbt.games/news/2024/10/14/counter-strike-no-s-10-fps-na-rtx-3090-predstavlen-ii-generiruyushhei-igrovoi-process-sutera-valve.html)
-   - [Создатель Counter-Strike признался, что жалеет об уходе из Valve](https://ixbt.games/news/2025/07/16/sozdatel-counter-strike-priznalsya-cto-zaleet-ob-uxode-iz-valve.html)
-   - [Рынок скинов CS2 потерял более полумиллиарда долларов стоимости из-за новой функции Steam](https://ixbt.games/news/2025/07/22/rynok-skinov-cs2-poteryal-bolee-polumilliarda-dollarov-stoimosti-iz-za-novoi-funkcii-steam.html)  *2025/07/22*
-- 4PDA
-   - [Исследование: фанаты Counter-Strike принимают решения быстрее прочих](https://4pda.to/2025/02/24/439004/issledovanie_fanaty_counter_strike_prinimayut_resheniya_bystree_prochikh_gejmerov/)
-   - [Настоящая эпидемия. Создатель Counter-Strike оценил масштаб проблемы с читерами в играх](https://4pda.to/2025/06/01/442583/nastoyaschaya_epidemiya_sozdatel_counter_strike_otsenil_masshtab_problemy_s_chiterami_v_igrakh/)
+- [Counter Strike](games/Counter%20Strike.md)
 
 # Wikipedia
 
@@ -416,75 +385,13 @@
 
 - [Wikipedia / List of Blizzard Entertainment games](https://en.wikipedia.org/wiki/List_of_Blizzard_Entertainment_games)
 
-## Warcraft
-
-- [Википедия / Вселенная Warcraft](https://ru.wikipedia.org/wiki/%D0%92%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_Warcraft)
-
-### Warcraft III
-
-#### [Dota 2](https://www.dota2.com/home)
-
-- [Dota 2 Heroes](https://www.dota2.com/heroes)  *From magical tacticians to fierce brutes and cunning rogues, Dota 2's hero pool is massive and limitlessly diverse. Unleash incredible abilities and devastating ultimates on your way to victory.*
-- [Wikipedia / Dota 2](https://en.wikipedia.org/wiki/Dota_2)
-   - *The game is a sequel to Defense of the Ancients (DotA), a community-created mod for Blizzard Entertainment's Warcraft III: Reign of Chaos.*
-- [Quora / What's Dota 2's technology stack?](https://www.quora.com/Whats-Dota-2s-technology-stack)
-
-#### Warsmash (альтернативный открытый игровой движок для игры Warcraft III)
-
-- *написан на языке программирования Java с использованием фреймворка для разработки игр libGDX*
-- [GitHub](https://github.com/Retera/WarsmashModEngine/)
-- [Хабр / Blizzard потребовала у разработчика удалить созданный им альтернативный движок для Warcraft III](https://habr.com/ru/news/t/675036/)
-
-## Diablo I
-
-- [Wikipedia](https://en.wikipedia.org/wiki/Diablo_(video_game))
-   - [Википедия](https://ru.wikipedia.org/wiki/Diablo_(%D0%B8%D0%B3%D1%80%D0%B0))
-- reddit
-   - [Diablo devolved - magic behind the 1996 computer game](https://www.reddit.com/r/programming/comments/8s72jp/diablo_devolved_magic_behind_the_1996_computer/)
-- Hacker News
-   - [Diablo devolved – magic behind the 1996 computer game](https://news.ycombinator.com/item?id=17338886)
-- GitHub
-   - [diasurgical/devilution: Diablo devolved - magic behind the 1996 computer game](https://github.com/diasurgical/devilution)
-   - [diasurgical/devilutionX: Diablo build for modern operating systems](https://github.com/diasurgical/devilutionX)
-   - [wheybags/freeablo: Modern reimplementation of the Diablo 1 game engine](https://github.com/wheybags/freeablo)
-- Хабр
-   - [26 лет игре Diablo](https://habr.com/ru/company/timeweb/blog/707958/)
-      - *Он задумал квест-«бродилку» с серьезной боевой составляющей и пошаговой механикой. Основная идея Дэвида заключалась в том, что геймер должен иметь возможность влиться в игровой процесс практически сразу, без длительной предварительной подготовки, просто выбрав тип своего персонажа — «воин», «маг», «разбойник» и т.д. При этом такие классы, по задумке разработчика, не должны ограничивать игрока в применении игровой тактики, доступных видах атак или защиты — они просто предоставляют ему немного разные возможности при прохождении заданий.*
+- [Warcraft](games/Warcraft.md)
+- [Diablo](games/Diablo.md)
 
 # id Software
 
-## Quake
-
-- [Linux Quake HOWTO](https://www.opennet.ru/docs/HOWTO/Quake-HOWTO.html)
-- [Portals and Quake](https://30fps.net/pages/pvs-portals-and-quake/)
-   - Хабр / [Порталы: как устроен расчёт видимости в Quake](https://habr.com/ru/articles/876058/)
-- [How quake.exe got its TCP/IP stack](https://fabiensanglard.net/quake_chunnel/index.html)
-   - Хабр / [Как в Quake.exe появился стек TCP/IP](https://habr.com/ru/articles/968396/)
-- [The Quake entity system: shell scripting for games](https://www.jmeiners.com/quake-entities/)
-   - Хабр / [Система объектов из Quake: шелл-скриптинг для игр](https://habr.com/ru/articles/967568/)
-- ITC.ua / [Quake Engine: как один движок стал культовой 3D-революцией](https://itc.ua/articles/quake-engine-pervaya-3d-revolyutsyya-y-tehnologycheskyj-kult/)
-
-## Doom
-
-- Хабр
-   - [К 30-летнему юбилею DOOM: как два садиста, психопат и мормон создали одну из величайших игр в истории?](https://habr.com/ru/companies/ruvds/articles/780374/)
-- Wikipedia
-   - [Doom (franchise)](https://en.wikipedia.org/wiki/Doom_(franchise))
-- [ZDoom](https://zdoom.org/index)
-   - [ZDoom/gzdoom: GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities](https://github.com/ZDoom/gzdoom)
-- [Skulltag](http://www.skulltag.com/)  *is a port for the original Doom and Doom II by id Software.*
-- Project Brutality
-   - [Mod DB](https://www.moddb.com/mods/project-brutality)
-   - [GitHub](https://github.com/pa1nki113r/Project_Brutality)
-- YouTube / [Code a DOOM-like game engine from scratch in C [PART I]](https://www.youtube.com/watch?v=p7f9p9nDsmc)
-   - [jeuxdemains/DOOM-like-game-engine-part-I](https://github.com/jeuxdemains/DOOM-like-game-engine-part-I)  *The source code of part I of the video tutorial on coding a DOOM-like game engine from scratch.*
-   - Shazoo / [Вы можете написать свой движок в стиле DOOM с нуля на C при помощи этого руководства](https://shazoo.ru/2024/07/06/158350/vy-mozete-napisat-svoi-dvizok-v-stile-doom-s-nulia-na-c-pri-pomoshhi-etogo-rukovodstva)
-- [Это случилось, Doom запустили на видеокарте. Без процессора и остального](https://itc.ua/news/eto-sluchylos-doom-zapustyly-na-vydeokarte-bez-protsessora-y-ostalnogo/)
-- DTF / [ИИ от Google имитирует DOOM в режиме реального времени, открывая новые возможности для разработки игр](https://dtf.ru/games/2984133-ii-ot-google-imitiruet-doom-v-rezhime-realnogo-vremeni-otkryvaya-novye-vozmozhnosti-dlya-razrabotki-igr)
-- Overclockers.ru / [Джон Кармак написал движок самого первого Doom в течение 28-часового кодинг-марафона](https://overclockers.ru/games/show/139145/dzhon-karmak-napisal-dvizhok-samogo-pervogo-doom-v-techenie-28-chasovogo-koding-marafona)
-- 3ДНьюс / [Энтузиаст портировал Doom прямо в документ Word — игра работает хорошо, но звука нет](https://3dnews.ru/1116976/entuziast-portiroval-doom-pryamo-v-dokument-word-igra-rabotaet-horosho-no-zvuka-net)
-- [Why fastDOOM is fast](https://fabiensanglard.net/fastdoom/index.html) by *FABIEN SANGLARD*
-   - Хабр / [В чём причина высокой скорости fastDOOM](https://habr.com/ru/articles/888166/)
+- [Quake](games/Quake.md)
+- [Doom](games/Doom.md)
 
 # Arkane Studios
 
@@ -542,20 +449,6 @@
 - [Wikipedia](https://en.wikipedia.org/wiki/Vangers)
 - [GitHub](https://github.com/KranX/Vangers)
 
-# Serious Sam  *(first-person shooters)*
-
-- [Wikipedia](https://en.wikipedia.org/wiki/Serious_Sam)
-- OpenNet
-   - [Игровой движок Serious v1 переведён в разряд свободных продуктов](https://www.opennet.ru/opennews/art.shtml?num=44030)
-   - [Игровой движок Serious Sam Classic актуализирован для Linux](https://www.opennet.ru/opennews/art.shtml?num=57196)
-- LINUX.ORG.RU / [Игровой движок Serious Sam Classic портирован на Linux](https://www.linux.org.ru/news/games/16870341)
-   - *По мере развития игровой графики и железа сильно менялась архитектура игр, система взаимодействия графического API и кода движка. В старых api игра меняла кучу разных параметров выводила модель, потом снова меняла параметры, выводила следующую. В современных api игра заранее готовит все настройки пакетами. Да и выводит из нескольких потоков. По мере роста сложности контента менялся и общий подход к рендерингу, например вместо рендеринга сразу в фреймбуфер начали заполнять буфер, хранящий вместо RGB, индекс материала, вектор нормали + ещё всякое, чтоб сначала построить сложную геометрию и только потом обсчитывать тяжёлые шейдеры с кучей источников света, гарантированно выполняясь не больше раз чем реально пикселей на экране.*
-- GitHub
-   - [Croteam-official/Serious-Engine: An open source version of a game engine developed by Croteam for the classic Serious Sam games.](https://github.com/Croteam-official/Serious-Engine)
-   - [icculus/Serious-Engine: An open source version of a game engine developed by Croteam for the classic Serious Sam games.](https://github.com/icculus/Serious-Engine)
-   - [tx00100xt/SeriousSamClassic: Open source game engine version developed by Croteam for Serious Sam Classic (Windows, Linux, FreeBSD, Raspberry Pi 4). Based on https://github.com/Croteam-official/Serious-Engine and linux port https://github.com/icculus/Serious-Engine](https://github.com/tx00100xt/SeriousSamClassic)
-   - [tx00100xt/SeriousSamClassic-VK: Open source game engine version developed by Croteam for Serious Sam Classic with Vulkan support (Windows, Linux, FreeBSD, Raspberry Pi 4). Based on https://github.com/sultim-t/Serious-Engine-Vk and linux port https://github.com/icculus/Serious-Engine](https://github.com/tx00100xt/SeriousSamClassic-VK)
-
 # Age of Empires (AoE)  *(real-time strategy video game based on history)*
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Age_of_Empires_(video_game))
@@ -592,31 +485,6 @@
 - [Wikipedia](https://en.wikipedia.org/wiki/Barotrauma_(video_game))
 - [GitHub](https://github.com/Regalis11/Barotrauma)
 
-# Caesar
-
-- [Caesar (video game)](https://en.wikipedia.org/wiki/Caesar_(video_game))  *is a city-building video game*
-- Хабр / Ремейк Caesar III
-   - Bitbucket
-      - [caesaria](https://bitbucket.org/dalerank/caesaria/src/master/)
-      - [caesaria-emscripten](https://bitbucket.org/dalerank/caesaria-emscripten/src/master/)
-   - [Back-инжиниринг Caesar III](https://habr.com/ru/articles/221913/)
-   - [Reverse-инжиниринг Caesar III (часть 2, Рисование города)](https://habr.com/ru/articles/222943/)
-   - [Продолжаем разбирать Caesar III© (Игровая механика)](https://habr.com/ru/articles/224931/)
-   - [Генерация больших карт в ремейке игры «Caesar III(с)»](https://habr.com/ru/articles/230829/)
-   - [Портирование любимой игры под Android](https://habr.com/ru/articles/233737/)
-   - [Да будет брошен жребий ©](https://habr.com/ru/articles/235259/)
-   - [Ремейк Caesar III: математическая модель города](https://habr.com/ru/articles/235813/)
-   - [Caesar III: game loop](https://habr.com/ru/articles/239013/)
-   - [Caesar3 все таки open](https://habr.com/ru/articles/341974/)
-
-# Prince of Persia
-
-- [Jordan Mechner](https://www.jordanmechner.com/en/)
-- [jmechner/Prince-of-Persia-Apple-II](https://github.com/jmechner/Prince-of-Persia-Apple-II)  *A running-jumping-swordfighting game I made on the Apple II from 1985-89*
-- Видео на DTF / [Как создавалась анимация персонажей в Prince of Persia (1989)](https://dtf.ru/avi/71124-kak-sozdavalas-animaciya-personazhei-v-prince-of-persia-1989)
-- [PrinceJS.com](https://princejs.com/)
-   - [oklemenz/PrinceJS](https://github.com/oklemenz/PrinceJS)  *Prince of Persia reimplementation written in HTML5 / JavaScript*
-
 # Burnout
 
 - Офтоп на DTF / [Разочаровался в играх](https://dtf.ru/flood/2919810-razocharovalsya-v-igrah)
@@ -646,52 +514,9 @@
 - 4PDA / [Наигрались. Исследование показало, что большинство геймеров не тратит много времени на игры](https://4pda.to/2025/03/03/439289/naigralis_issledovanie_pokazalo_chto_bolshinstvo_gejmerov_ne_tratit_mnogo_vremeni_na_igry/)  *3.03.25*
    - *переход к созданию относительно коротких, но насыщенных тайтлов — это позволит сократить сроки разработки и попасть в аудиторию, у которой больше нет времени на игры*
 
-# Tetris
-
-- iXBT.games / [Игрок впервые прошёл «Тетрис» до конца и достиг «мифического перерождения»](https://ixbt.games/news/2024/10/08/igrok-vpervye-prosyol-tetris-do-konca-i-dostig-mificesokgo-pererozdeniya.html)
-- MIT News / [MIT’s Justin Yu wins Classic Tetris World Championship](https://news.mit.edu/2023/justin-yu-wins-tetris-world-championship-1027)
-
-# Pinball
-
-- Shazoo / [Бывший инженер Microsoft случайно заставил классический Pinball работать на частоте 5000 кадров в секунду](https://shazoo.ru/2025/09/10/172762/byvsii-inzener-microsoft-slucaino-zastavil-klassiceskii-pinball-rabotat-na-castote-5000-kadrov-v-sekundu)
-
-# Minecraft
-
-- iPhones.ru / [Взял чужую игру и переделал в культовый хит. Как появился Minecraft, в который играет весь мир](https://www.iphones.ru/iNotes/istoriya-minecraft-kto-pridumal-glavnuyu-igru-sovremennoy--industrii#google_vignette)
-- GeekBrains / [В чем суть Майнкрафта: свобода творчества и развитие](https://gb.ru/blog/sut-mainkrafta/)
-- 3ДНьюс / [Minecraft запустили на 20-летней видеокарте с 8 Мбайт видеопамяти](https://3dnews.ru/1122274/minecraft-zapustili-na-20letney-videokarte-s-8-mbayt-videopamyati)
-- CQ / [На каком языке программирования написали Minecraft](https://cq.ru/articles/gaming/na-kakom-iazyke-napisan-minecraft)
-- Хабр
-   - [Представлен сервер Minecraft, написанный на COBOL](https://habr.com/ru/news/870228/)
-   - Minecraft на Unity
-      - [Построение одного чанка](https://habr.com/ru/articles/982608/)
-      - [Логика разрушения блоков](https://habr.com/ru/articles/985238/)
-   - [Minecraft: история длиной в 16 (уже 17) лет](https://habr.com/ru/companies/timeweb/articles/986088/)
-- iXBT / [Энтузиаст запустил cамый маленький в мире сервер Minecraft на микроконтроллере за 1$](https://www.ixbt.com/live/games/entuziast-zapustil-camyy-malenkiy-v-mire-server-minecraft-na-mikrokontrollere-za-1.html)
-- SHAZOO.ru / [Claude воссоздал Minecraft за 10 долларов с первой попытки](https://shazoo.ru/2026/05/31/184845/claude-vossozdal-minecraft-za-10-dollarov-s-pervoi-popytki)
-
 # KZ
 
 - [ТОП казахских национальных игр, которые популярны по сей день](https://kazpravda.kz/n/top-kazahskih-natsionalnyh-igr-kotorye-populyarny-po-sey-den/)
-
-# Chess
-
-- [lichess.org](https://lichess.org/)  *Free Online Chess*
-   - [GitHub](https://github.com/lichess-org)
-- freeCodeCamp / [Code A Chess Game with an AI Opponent](https://www.freecodecamp.org/news/code-a-chess-game-with-ai-opponent/)  *chessboard dynamics, game mechanics, AI integration*
-- r/buildinpublic / [Created my own Chess website while unemployed. 8 months in with $169 MRR](https://www.reddit.com/r/buildinpublic/comments/1op6m44/created_my_own_chess_website_while_unemployed_8/)
-
-# Backgammon
-
-- Wikipedia
-   - [Backgammon](https://en.wikipedia.org/wiki/Backgammon)
-- Хабр
-   - Как я создавал онлайн игру «нарды»
-      - [(часть первая)](https://habr.com/ru/articles/832796/)
-      - [(часть вторая). Сервер / Хабр](https://habr.com/ru/articles/836698/)
-      - [(часть третья). Сервер / Хабр](https://habr.com/ru/articles/838342/)
-      - [(часть четвертая). Сервер / Хабр](https://habr.com/ru/articles/840146/)
-      - [(часть пятая). Сервер / Хабр](https://habr.com/ru/articles/841546/)
 
 # Twisted Metal
 
@@ -711,14 +536,6 @@
 
 - freeCodeCamp.org / [How to Build a Memory Card Game Using React](https://www.freecodecamp.org/news/how-to-build-a-memory-card-game-using-react/)  *You'll add game features like dynamic gameplay, card shuffling, animations, & more.*
 
-# Snake
-
-- Wikipedia
-   - [Snake (video game genre)](https://en.wikipedia.org/wiki/Snake_(video_game_genre))
-- freeCodeCamp.org / [How to Build a Snake Game using Phaser.js](https://www.freecodecamp.org/news/how-to-build-a-snake-game-using-phaserjs/)  *Who doesn't love the good old 90s Snake game?*
-- 3ДНьюс / [Представлена самая маленькая игра «Змейка» — она «поедает» субпиксели дисплея](https://3dnews.ru/1117294/razrabotchik-sozdal-versiyu-igri-zmeyka-ispolzuya-krohotnie-subpikseli-displeya)
-- 4PDA / [Легендарную «Змейку» сжали до 56 байт. Она помещается даже в QR-коде](https://4pda.to/2025/01/15/437437/legendarnuyu_zmejku_szhali_do_56_bajt_ona_pomeschaetsya_dazhe_v_qr_kode/)
-
 # Asteroids
 
 - Wikipedia
@@ -729,36 +546,9 @@
 
 - freeCodeCamp.org / [How to Build a Tic Tac Toe Game with Phaser.js](https://www.freecodecamp.org/news/how-to-build-a-tic-tac-toe-game-with-phaserjs/)  *You'll set up the game config, preload assets, draw the grid, start and stop the game, check for a winner, and more.*
 
-# Minesweeper
-
-- Wikipedia
-   - [Minesweeper (video game)](https://en.wikipedia.org/wiki/Minesweeper_(video_game))
-- Хабр
-   - От консоли к GUI: Как написать игру «Сапёр» на Python с нуля
-      - [версия консоли (часть первая)](https://habr.com/ru/articles/936038/)
-      - [версия GUI (часть вторая)](https://habr.com/ru/articles/937688/)
-
 # Hangman
 
 - Real Python / [Build a Hangman Game With Python and PySimpleGUI](https://realpython.com/hangman-python-pysimplegui/)
-
-# The Sims
-
-- 4PDA / [Почему у The Sims не было конкурентов? Автор inZOI понял это на своей шкуре](https://4pda.to/2025/03/16/439745/pochemu_u_the_sims_ne_bylo_konkurentov_avtor_inzoi_ponyal_eto_na_svoej_shkure/)
-   - *Проблемы возникают не только при добавлении новых вещей — они растут по экспоненте. В какой-то момент поиск багов в такой огромной игре превращается в догонялки с невидимыми призраками.*
-
-# Pong
-
-- GDevelop / [Ping pong - a game example](https://gdevelop.io/game-example/free/ping-pong)
-- Instructables / [Pong : 9 Steps (with Pictures)](https://www.instructables.com/Pong/)
-- IndieGameDev.net / [How To Make Pong: The Architecture](https://indiegamedev.net/2020/02/09/making-your-first-game-pong-the-architecture/)
-- Godot
-   - gameidea.org / [Make Pong Game in Godot](https://gameidea.org/2024/10/05/make-pong-game-in-godot/)
-      - [Godot Forum](https://forum.godotengine.org/t/how-to-make-a-pong-game-beginner-tutorial/87074)
-- r/gamedev / [Is Pong really a good starting point?](https://www.reddit.com/r/gamedev/comments/3aguu7/is_pong_really_a_good_starting_point/)
-- Scratch Wiki / [How to Make a Pong Game](https://en.scratch-wiki.info/wiki/How_to_Make_a_Pong_Game)
-- MIT App Inventor / [Pong](https://appinventor.mit.edu/explore/teach/pong)
-- Construct.net / [Pong Game Beginner](https://www.construct.net/en/tutorials/pong-game-beginner-937)
 
 # Kirby
 

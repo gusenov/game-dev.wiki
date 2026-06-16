@@ -10,6 +10,7 @@
    - Хабр / [Программирование автомобилей в играх](https://habr.com/ru/articles/931822/)
 - [studio structure](https://www.linkedin.com/posts/sergeivasjuk_stop-blaming-your-team-the-real-problem-activity-7399401606166847488-TpzX/)
 - Хабр / [12 популярных мифов про геймдев и игровую графику](https://habr.com/ru/companies/ggsel/articles/986634/)
+- The GitHub Blog / [Beyond the engine: 10 open source projects shaping how games actually get made](https://github.blog/open-source/gaming/beyond-the-engine-10-open-source-projects-shaping-how-games-actually-get-made/)
 
 # Books
 
@@ -103,29 +104,6 @@
 - r/gamedev
    - [Writing a Game Loop in Haskell](https://www.reddit.com/r/gamedev/comments/24sjs7/writing_a_game_loop_in_haskell_xpost_rprogramming/)
 
-# Animation
-
-- [Pixar in a Box](https://www.khanacademy.org/computing/pixar)
-- Pixar animation software
-   - [part 1](http://www.olivier-ladeuix.com/blog/2013/04/28/pixar-animation-software/)
-   - [part II](http://www.olivier-ladeuix.com/blog/2014/04/28/pixar-animation-software-part-ii/)
-   - [part III](http://www.olivier-ladeuix.com/blog/2019/05/01/pixar-animation-software-part-iii/)
-- [Hands-On C++ Game Animation Programming](https://www.packtpub.com/product/hands-on-c-game-animation-programming/9781800208087)
-- [**Animating 2D Characters for Games in Blender™**](https://www.barnesandnoble.com/w/animating-2d-characters-for-games-in-blender-alan-thorn/1120649639) by *Alan Thorn* - 132 pages
-- **Game Anim. Video Game Animation Explained** by *Jonathan Cooper*
-   - [Twitter / @GameAnim](https://twitter.com/GameAnim)
-- [#анимация — подборка статей на DTF](https://dtf.ru/tag/%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)
-- [cprogramming.com / Game Programming in C and C++](https://www.cprogramming.com/game-programming.html)
-   - [Designing An Object Oriented Animation Engine](https://www.cprogramming.com/tutorial/animation/animation_engine_design.html)
-- [unrealengine.com/en-US/feed/all/animation](https://www.unrealengine.com/en-US/feed/all/animation)
-   - [Break into 3D animation with our free starter course](https://www.unrealengine.com/en-US/blog/break-into-3d-animation-with-our-free-starter-course)
-- GameDeveloper.com / [Improved Lerp Smoothing](https://www.gamedeveloper.com/programming/improved-lerp-smoothing-)
-- Alan Zucconi
-   - [An Introduction to Procedural Animations](https://www.alanzucconi.com/2017/04/17/procedural-animations/)
-   - [Inverse Kinematics in 2D - Part 1](https://www.alanzucconi.com/2018/05/02/ik-2d-1/)
-   - [Inverse Kinematics in 3D](https://www.alanzucconi.com/2020/09/14/inverse-kinematics-in-3d/)
-- AshOfGods.com / [Техника ротоскопирования](https://ashofgods.com/ru/news-ru/kickstarter_upd4/)
-
 # Procedural Generation
 
 - Wikipedia
@@ -202,80 +180,6 @@
    - [A collection of videos on programming and scripting languages relevant to game development](https://www.youtube.com/playlist?list=PLS9MbmO_ssyCzjONn8v796nUGRXMX389H)
    - [Game Engines by Language](https://www.youtube.com/playlist?list=PLS9MbmO_ssyBf6rqCLj0nwaz_uCJ8_XZq)
 
-## Rust
-
-- **[Hands-on Rust. Effective Learning through 2D Game Development and Play](https://pragprog.com/titles/hwrust/hands-on-rust/)** by *Herbert Wolverson* - 342 pages
-- **[Game Development with Rust and WebAssembly. Learn how to run Rust on the web while building a game](https://www.packtpub.com/product/game-development-with-rust-and-webassembly/9781801070973)** by *Eric Smith* - 476 pages
-- [Bevy - A data-driven game engine built in Rust](https://bevyengine.org/)
-   - [Learn](https://bevyengine.org/learn/)
-- Хабр / [Миграция с Bevy на Unity](https://habr.com/ru/articles/905544/)
-- [Are we game yet?](https://arewegameyet.rs/)
-   - [GitHub](https://github.com/rust-gamedev/arewegameyet)
-- [Leaving Rust gamedev after 3 years](https://loglog.games/blog/leaving-rust-gamedev/)
-   - Хабр
-      - [часть 1](https://habr.com/ru/articles/811163/)
-      - [часть 2](https://habr.com/ru/articles/812661/)
-      - [часть 3](https://habr.com/ru/articles/813139/)
-      - [часть 4](https://habr.com/ru/articles/813597/)
-- Хабр / [Создаём арканоид в VGA-текстовом режиме на Rust без std и alloc (своя мини ОС)](https://habr.com/ru/articles/907162/)
-- Хабр / [Как построить игру на Rust аналог Super Mario](https://habr.com/ru/articles/912296/)
-
-## C++
-
-- YouTube
-   - [CppCon 2020 / Become A Game Developer In 5 Minutes Or Less](https://youtu.be/H4N8xYue_3Q)
-   - [АйТиБорода / Интервью с Lead Core Developer World of Tanks Blitz](https://youtu.be/QQZmDWnV618)
-   - [File I/O for Game Developers: Past, Present, and Future with C++](https://www.youtube.com/watch?v=1CdduHa-KgA) by *Guy Davidson*
-- [API Design for C++](https://apibook.com/blog/)
-- [Introduction to the fundamentals of computer systems programming](https://cs61.seas.harvard.edu/site/2019/)
-   - [Some useful strategies for synchronization using a game called pong](https://cs61.seas.harvard.edu/site/2019/Pong/)
-      - [cs61-psets Git repository](https://github.com/cs61/cs61-f19-psets/tree/master/pset6)
-   - [How to support network robustness by handling loss, delay, congestion, and unexpected inputs](https://cs61.seas.harvard.edu/site/2019/NetworkPong/)
-- [github.com/Caerind/AwesomeCppGameDev](https://github.com/Caerind/AwesomeCppGameDev)
-- [PVS‑Studio / #GameDev](https://pvs-studio.com/en/blog/posts/?tag=GameDev)
-- [Single Module Builds – The Fastest Heresy in Town](https://accu.org/journals/overload/25/138/thomason_2360/)
-   - *In the games industry, many large engines use ‘unity builds’. A unity build reduces the number of modules in a compilation and has a significant impact on build time.*
-- [C++ Game Engine Libs](https://blog.brianna.town/c-custom-game-engine-libraries) by *Brianna Townsend*
-
-## Python
-
-- RealPython.com / [Top Python Game Engines](https://realpython.com/top-python-game-engines/)
-- [Making Games with Python & Pygame](https://inventwithpython.com/pygame/)
-   - [Squirrel Eat Squirrel](https://inventwithpython.com/pygame/chapter8.html)
-- **[Human-Computer Interaction in Game Development with Python. Design and Develop a Game Interface Using HCI Technologies and Techniques](https://link.springer.com/book/10.1007/978-1-4842-8182-6)** by *Joseph Thachil George, Meghna Joseph George* - 323 pages
-- [pygamelib/pygamelib](https://github.com/pygamelib/pygamelib)  *A (not so) small python library for console (as in terminal) game development. It is developed as a framework to help learn development and python in an entertaining way.*
-- [Make games with Python — Raspberry Pi Official Magazine](https://magazine.raspberrypi.com/books/make-games-with-python-2nd-edition)
-   - [Make games with Python, 2nd edition — out now! - Raspberry Pi](https://www.raspberrypi.com/news/make-games-with-python-2nd-edition-out-now/)
-
-## Go
-
-- [Making Games in Go for Absolute Beginners](https://threedots.tech/post/making-games-in-go/) by *Miłosz Smółka*
-
-## JavaScript
-
-- **Making Games with JavaScript** by *Christopher Pitt*
-- [JavaScript for Games](https://jsforgames.com/)
-- freeCodeCamp.org
-   - [Powerful JavaScript Frameworks for Game Developers](https://www.freecodecamp.org/news/javascript-frameworks-for-game-developers/)
-   - [JavaScript GameDev with Kaboom.js](https://www.freecodecamp.org/news/javascript-gamedev-with-kaboomjs/)
-   - [Create an Animated Physics Game with JavaScript](https://www.freecodecamp.org/news/create-an-animated-physics-game-with-javascript/)
-      - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_create-an-animated-physics-game-with-javascript-activity-7188930565247496192-cGSd/)
-   - YouTube / [20 Award-Winning JavaScript Games – js13kGames 2021 Winners](https://www.youtube.com/watch?v=UiYhTcqx_wk)
-   - [Powerful JavaScript Frameworks for Game Developers](https://www.freecodecamp.org/news/javascript-frameworks-for-game-developers/)  *key features and use cases for Phaser, Pixi.js, Three.js, Babylon.js, and PlayCanvas*
-- [proyecto26/awesome-jsgames](https://github.com/proyecto26/awesome-jsgames)  *A curated list of awesome JavaScript Games*
-
-## C#
-
-- [Building a self-contained game in C# under 2 kilobytes](https://migeel.sk/blog/2024/01/02/building-a-self-contained-game-in-csharp-under-2-kilobytes/) by *Michal Strehovsky*
-   - Хабр / [Собираем автономную игру на C# в 2 килобайтах](https://habr.com/ru/companies/ruvds/articles/784776/)
-- YouTube / [Building the Smallest C# Game That Doesn’t Need .NET](https://www.youtube.com/watch?v=iHIh5WoIvks)
-
-## Haskell
-
-- [Of Boxes and Threads: Game development in Haskell](https://aas.sh/blog/of-boxes-and-threads/)
-- [Developing a video game in Haskell](https://medium.com/codex/developing-a-video-game-in-haskell-e8259050e4dc) by *A.E.Veltstra*
-- Хабр / [Змейка на Haskell с циклом Гамильтона](https://habr.com/ru/articles/551504/)
-
 ## GDL
 
 - Wikipedia
@@ -298,104 +202,6 @@
 - [Hot Reloading C++ Code (or How I Learned to Stop Worrying and Loathe the Linker) – JonCodesThings](https://joncodesthings.net/2019/02/23/hot-reloading-c-code-or-how-i-learned-to-stop-worrying-and-loath-the-linker/)
 - Game Development Stack Exchange
    - [hot reload - How can one implement hot-swappable C++ modules?](https://gamedev.stackexchange.com/questions/221/how-can-one-implement-hot-swappable-c-modules)
-
-# Math
-
-- [Vectozavr](https://vectozavr.ru/)
-   - [YouTube](https://www.youtube.com/c/vectozavr)
-- **Matrix Transforms for Computer Games and Animation** by *John Vince*
-- [Engineering Notes](http://danceswithcode.net/engineeringnotes/)
-  - [Rotating Points in Two-Dimensions](http://danceswithcode.net/engineeringnotes/rotations_in_2d/rotations_in_2d.html)
-  - [Rotations in Three-Dimensions: Euler Angles and Rotation Matrices](http://danceswithcode.net/engineeringnotes/rotations_in_3d/rotations_in_3d_part1.html)
-  - [Rotation Quaternions, and How to Use Them](http://danceswithcode.net/engineeringnotes/quaternions/quaternions.html)
-  - [Interpolation](http://danceswithcode.net/engineeringnotes/interpolation/interpolation.html)
-- [Freya Holmér](https://acegikmo.com/)
-   - [YouTube](https://www.youtube.com/acegikmo)
-      - [Math for Game Devs [2022]](https://www.youtube.com/playlist?list=PLImQaTpSAdsArRFFj8bIfqMk2X7Vlf3XF)
-- [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/)
-- **[Mathematics for Game Programming and Computer Graphics. Explore the essential mathematics for creating, rendering, and manipulating 3D virtual environments](https://www.packtpub.com/product/mathematics-for-game-programming-and-computer-graphics/9781801077330)** by *Penny de Byl* - 444 pages
-- [Alan Zucconi](https://www.alanzucconi.com/)
-   - [A Gentle Primer on 2D Rotations](https://www.alanzucconi.com/2016/02/03/2d-rotations/)
-   - [The Transformation Matrix](https://www.alanzucconi.com/2016/02/10/tranfsormation-matrix/)
-   - [Linear Interpolation](https://www.alanzucconi.com/2021/01/24/linear-interpolation/)
-- [Amit Patel](https://theory.stanford.edu/~amitp/)  *interactive explanations of math and computer science topics*
-   - [Game Programming](http://www-cs-students.stanford.edu/~amitp/gameprog.html)
-   - [A*](https://theory.stanford.edu/~amitp/GameProgramming/)
-      - [Introduction to A*](http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html)
-- [Red Blob Games](https://www.redblobgames.com/)  *interactive visual explanations of math and algorithms, using motivating examples from computer games.*
-- [Game-related blog](https://simblob.blogspot.com/) by *Amit Patel*
-
-# Physics
-
-- Bullet Physics
-   - [**Learning Game Physics with Bullet Physics and OpenGL** by *Chris Dickinson*](https://www.packtpub.com/product/learning-game-physics-with-bullet-physics-and-opengl/9781783281879)
-      - [examples](https://resources.oreilly.com/examples/9781783281879)
-   - [Bullet’s Collision Algorithm](https://andysomogyi.github.io/mechanica/bullet.html)
-      - This document attempts to better document the Bullet physics library, much of it based direclty on the [Bullet Wiki](http://www.bulletphysics.org/mediawiki-1.5.8/index.php/Tutorial_Articles/)
-   - Autodesk
-      - [Maya 2022 Help](https://help.autodesk.com/view/MAYAUL/2022/ENU/)
-         - [Simulation and Effects](https://help.autodesk.com/view/MAYAUL/2022/ENU/?guid=GUID-04EA8AE9-5081-426F-8122-D56461A69B0A)
-            - [Bullet Rigid and Soft Body Dynamics](https://help.autodesk.com/view/MAYAUL/2022/ENU/?guid=GUID-CC0BDE04-468D-4383-9553-14157E23D171)
-- **Learning Physics Modeling with PhysX** by *Krishna Kumar*
-- [**Beginning Math and Physics for Game Programmers**](https://www.oreilly.com/library/view/beginning-math-and/0735713901/) by *Wendy Stahler* - 500 pages
-- **Physics modeling for game programmers** by *David Conger* - 513 pages
-- [**Physics for Game Developers**](https://www.oreilly.com/library/view/physics-for-game/9781449361037/) by *Bryan Bywalec, David M Bourg* - 578 pages
-- [**Game Physics**](https://www.sciencedirect.com/book/9780123749031/game-physics) by *David H. Eberly* - 902 pages
-- **[Physics for Game Programmers](https://link.springer.com/book/10.1007/978-1-4302-0021-5#about)** by *Grant Palmer* - 472 pages
-- **[Physics for Game Developers](https://www.oreilly.com/library/view/physics-for-game/9781449361037/)** by *David M. Bourg and Bryan Bywalec* - 580 pages
-- **[Introduction to Game Physics with Box2D](https://www.routledge.com/Introduction-to-Game-Physics-with-Box2D/Parberry/p/book/9781466565760)** by *Ian Parberry* - 275 pages
-- **[Game Physics Cookbook. Discover over 100 easy-to-follow recipes to help you implement efficient game physics and collision detection in your games](https://www.packtpub.com/product/game-physics-cookbook/9781787123663)** by *Gabor Szauer* - 480 pages
-- [CG Channel](http://www.cgchannel.com/)
-   - [physics](http://www.cgchannel.com/tag/physics/)
-      - [Nvidia open-sources PhysX 5](http://www.cgchannel.com/2022/11/nvidia-open-sources-physx-5/)
-- [Minimal-dependency C++ implementation of Gilbert–Johnson–Keerthi (GJK) algorithm (classic technique for 2D & 3D narrow-phase collision detection between two convex polyhedrons)](https://github.com/melax/sandbox/blob/master/include/gjk.h) by Stan Melax (game physics wizard)
-- **[Game Physics in One Weekend Series](https://gamephysicsweekend.github.io/)** by *[Gregory Hodges](https://twitter.com/ghodges_dev) (programmer at Intel, previously at id Software)*
-- [GameDev.ru](https://gamedev.ru/)
-   - [Сообщества разработчиков компьютерных игр](https://gamedev.ru/community/)
-      - [Разработка физики для игр](https://gamedev.ru/community/gd_physcomm/)
-         - [Статьи](https://gamedev.ru/community/gd_physcomm/articles/)
-            - [Физика на пальцах: импульсный движок](https://gamedev.ru/community/gd_physcomm/articles/phys_engine_development)
-   - [Программирование игр](https://gamedev.ru/code/)
-      - [Статьи](https://gamedev.ru/code/articles/)
-         - [Физика](https://gamedev.ru/code/articles/?physics)
-            - [Физика «на пальцах»: Position-Based подход](https://gamedev.ru/code/articles/PositionBasedPhysics)
-- [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)  *A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West.*
-- [What makes game physics so satisfying to watch?](https://www.linkedin.com/posts/muzahidmaruf_what-makes-game-physics-so-satisfying-to-activity-7375177667177869313-NeOe) by *Muzahid Maruf*
-
-## KawaiiPhysics
-
-- [pafuhana1213/KawaiiPhysics](https://github.com/pafuhana1213/KawaiiPhysics)  *Simple Pseudo Physics for UnrealEngine4 & 5*
-- Shazoo / [Разработчик плагина Kawaii Physics для Unreal Engine обрадовался его использованию в Clair Obscur: Expedition 33](https://shazoo.ru/2025/07/26/170780/razrabotcik-plagina-kawaii-physics-dlia-unreal-engine-obradovalsia-ego-ispolzovaniiu-v-clair-obscur-expedition-33)
-
-## Havok
-
-- 3ДНьюс / [Первое за 10 лет технодемо легендарного физического движка Havok впечатлило геймеров](https://3dnews.kz/1117094/pervoye-za-10-let-tekhnodemo-legendarnogo-fizicheskogo-dvizhka-havok-vpechatlilo-geymerov)  *22.01.2025*
-- Overclockers.ru / [Havok представил первую за 10 лет обновленную технологию физического движка](https://overclockers.ru/blog/goldas/show/204151/Havok-predstavil-pervuju-za-10-let-obnovlennuju-tehnologicheskuju-fizicheskogo-dvizhka)  *22 янв 2025*
-
-# Audio
-
-- **Getting Started with C++ Audio Programming for Game Development. A hands-on guide to audio programming in game development with the FMOD audio library and toolkit** by *David Gouveia*
-- **Game Audio Programming. Principles and Practices** edited by *Guy Somberg*
-- **Game Audio Programming 2. Principles and Practices** edited by *Guy Somberg*
-- **Game Audio Programming 3. Principles and Practices** edited by *Guy Somberg*
-- **Linux Sound Programming** by *Jan Newmarch*
-- [**Game Audio Implementation. A Practical Guide Using the Unreal Engine**](http://www.gameaudioimplementation.com/) by *Richard Stevens and Dave Raybould* - 486 pages
-- **[Music for Film and Game Soundtracks with FL Studio](https://www.packtpub.com/product/music-for-film-and-game-soundtracks-with-fl-studio/9781803233291)** by *Joshua Au-Yeung* - 266 pages
-- [Web Audio API: Advanced Sound for Games and Interactive Apps](https://webaudioapi.com/book/Web_Audio_API_Boris_Smus_html/toc.html) by *Boris Smus*
-- DSP Motion
-   - [DSP Motion. *Draw* sounds for your games and animations](https://twitter.com/tsugistudio/status/1544225968013066241)
-   - [DTF / DSP Motion позволяет рисовать звуковые эффекты для ваших анимаций](https://dtf.ru/s/gamedevnews/185268-dsp-motion-pozvolyaet-risovat-zvukovye-effekty-dlya-vashih-animaciy)
-- DTF
-   - [Как быстро, легко и бесплатно создать музыку для своей игры](https://dtf.ru/gamedev/246888-kak-bystro-legko-i-besplatno-sozdat-muzyku-dlya-svoey-igry)
-- [Video Game Audio](https://www.videogameaudio.com/) by *Leonard J. Paul*
-- Game Developer / [Procedural Audio in Unity](https://www.gamedeveloper.com/audio/procedural-audio-in-unity)
-- [Yarsa Labs Devblog](https://blog.yarsalabs.com/)
-   - [Unity](https://blog.yarsalabs.com/tag/unity/)
-      - [Procedural Sound Generation in Unity](https://blog.yarsalabs.com/creating-procedural-sound-in-unity/)
-- [Realtime Procedural Audio and Synthesized Piano in Unity 3D](https://shahriyarshahrabi.medium.com/realtime-procedural-audio-and-synthesized-piano-in-unity-3d-a98496a6df5e) by *Shahriar Shahrabi*
-- GDC Vault / [Procedural Audio for Video Games: Are we there yet?](https://www.gdcvault.com/play/1012645/Procedural-Audio-for-Video-Games) by *Nicolas Fournel*
-- [What’s The Deal With Procedural Game Audio?](https://designingsound.org/2014/10/31/whats-the-deal-with-procedural-game-audio/)
-- Хабр / [Не «Эрон-дон-доном» единым: легендарные саундтреки к компьютерным играм](https://habr.com/ru/companies/ru_mts/articles/845994/)
 
 # Visual
 
@@ -436,21 +242,6 @@
    - [Machine learning in video games](https://en.wikipedia.org/wiki/Machine_learning_in_video_games)
 - [**Beginning Game AI with Unity. Programming Artificial Intelligence with C#**](https://link.springer.com/book/10.1007/978-1-4842-6355-6#about) by *Sebastiano M. Cossu* - 143 pages
 
-# GUI
-
-- UI интерфейсы из игр
-   - [Game UI Database](https://gameuidatabase.com)
-   - [Interface In Game](https://interfaceingame.com/)
-- [Dear ImGui — GUI-фреймворк на C++ с открытым исходным кодом, используемый при разработке многих игр и приложений, чаще всего при создании инструментов инструментов.](https://github.com/ocornut/imgui)
-   - [Треды, где люди делятся UI](https://github.com/ocornut/imgui/labels/gallery)
-- **Game Interface Design** by *Brent Fox* - 212 pages
-- Wikipedia
-   - [CEGUI](https://en.wikipedia.org/wiki/CEGUI)  *designed for the needs of video games*
-- MY.GAMES / [In-game UI is a huge part of gaming experience. Players interact with interface elements like mini-map or inventory all the time while playing. Which inventory do you prefer: grid, list, or radial?](https://www.linkedin.com/posts/mygames_ui-gamedev-activity-7239539416996691968-2_lJ/)
-- Хабр
-   - [UX и ограничения памяти: как принципы геймдева помогают проектировать интерфейсы](https://habr.com/ru/companies/bitrix/articles/928270/)
-   - [Визуальный шум в игровых интерфейсах](https://habr.com/ru/articles/977464/)
-
 # Job System
 
 - Intel
@@ -473,32 +264,6 @@
 - [Wikipedia / List of open-source video games](https://en.wikipedia.org/wiki/List_of_open-source_video_games)
 - [Simple web game in C++14 using SDL2 / Model View Controller / Meta State Machine / Dependency Injection / Range-V3 / Emscripten](https://github.com/modern-cpp-examples/match3)
 - [Форум LINUX.ORG.RU](https://www.linux.org.ru/forum/) / [Games](https://www.linux.org.ru/forum/games/) / [Классика на свободных движках](https://www.linux.org.ru/forum/games/11192801)
-
-# Multiplayer
-
-- [Photon Engine | Multiplayer Game Development Made Easy](https://www.photonengine.com/)
-   - [Client and Server SDKs' API Documentation](https://doc-api.photonengine.com/)
-- Wikipedia
-   - [Lag (video games)](https://en.wikipedia.org/wiki/Lag_(video_games))
-      - [Cloud gaming](https://en.wikipedia.org/wiki/Lag_(video_games)#Cloud_gaming)
-   - [Netcode](https://en.wikipedia.org/wiki/Netcode)  *is a blanket term most commonly used by gamers relating to networking in online games, often referring to synchronization issues between clients and servers.*
-- [GitHub / A Curated List of Game Network Programming Resources](https://github.com/MFatihMAR/Game-Networking-Resources)
-- [Development and Deployment of Multiplayer Online Games: from social games to MMOFPS, with stock exchanges in between](http://ithare.com/contents-of-development-and-deployment-of-massively-multiplayer-games-from-social-games-to-mmofps-with-stock-exchanges-in-between/)
-   - [Leanpub](https://leanpub.com/u/nobugs)
-      - [Development and Deployment of Multiplayer Online Games, Part ARCH. Architecture (Vol. I-III)](https://leanpub.com/b/development-and-deployment-of-multiplayer-online-games-part-arch)
-   - [Amazon](https://www.amazon.com/No-Bugs-Hare/e/B075P2538P/)
-      - [Development and Deployment of Multiplayer Online Games, Vol. I: GDD, Authoritative Servers, Communications (Development and Deployment of Multiplayer Games)](https://www.amazon.com/gp/product/3903213063/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i0)
-      - [Development and Deployment of Multiplayer Online Games, Vol. II: DIY, (Re)Actors, Client Arch., Unity/UE4/ Lumberyard/Urho3D](https://www.amazon.com/gp/product/3903213160/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i1)
-- **Let’s Build a Multiplayer Phaser Game with TypeScript, Socket.IO, and Phaser** by *Oscar Lodriguez*
-- [**Unity Multiplayer Games. Build engaging, fully functional, multiplayer games with Unity engine**](https://www.packtpub.com/product/unity-multiplayer-games/9781849692328) by *Alan R. Stagner* - 242 pages
-- [**Building Multiplayer Games in Unity. Using Mirror Networking**](https://link.springer.com/book/10.1007/978-1-4842-7474-3#about) by *Dylan Engelbrecht* - 235 pages
-- [**Developing Turn-Based Multiplayer Games with GameMaker Studio 2 and NodeJS**](https://link.springer.com/book/10.1007/978-1-4842-3861-5#about) by *Yadu Rajiv* - 206 pages
-- [**Multiplayer Game Programming. Architecting Networked Games**](https://www.oreilly.com/library/view/multiplayer-game-programming/9780134034355/) by *Joshua Glazer, Sanjay Madhav* - 386 pages
-- **[Networking and Online Games: Understanding and Engineering Multiplayer Internet Games](https://www.wiley.com/en-us/Networking+and+Online+Games%3A+Understanding+and+Engineering+Multiplayer+Internet+Games-p-9780470018576)** by *Grenville Armitage, Mark Claypool, Philip Branch* - 232 pages
-- [Amazon GameLift](https://aws.amazon.com/gamelift/) Enhance session-based multiplayer experiences with dedicated cloud servers
-- [PRISM-games](https://www.prismmodelchecker.org/games/) *is an extension of PRISM for the verification of probabilistic systems that can incorporate competitive or collaborative behaviour, modelled as stochastic multi-player games.*
-- [Going Super Sonic with Asio](https://mmoemulator.com/p/going-super-sonic-with-asio/)
-- Хабр / [Как работает сетевой код в многопользовательских играх](https://habr.com/ru/articles/905356/)
 
 # Security
 
@@ -596,14 +361,6 @@
 - [**The Fundamentals of C/C++ Game Programming. Using Target-Based Development on SBC’s**](https://www.routledge.com/The-Fundamentals-of-CC-Game-Programming-Using-Target-based-Development/Beuken/p/book/9781498788748) by *Brian Beuken* - 532 pages
 
 # OS
-
-## Android
-
-- [Android Developers](https://developer.android.com/)
-   - [Build games for Android](https://developer.android.com/games/)
-   - [Instant play games](https://developer.android.com/topic/google-play-instant/instant-play-games)
-      - *Full games that are packaged using Google Play Instant are eligible to be featured prominently on the homepage of the [Google Play Games app](https://play.google.com/store/apps/details?id=com.google.android.play.games). These instant games are full experience games, not trial versions. Players tap on the **Instant play** button to play the full game without needing to install it first.*
-- Хабр / [Flappy Bird на Си для Android весом APK всего 92 Килобайта](https://habr.com/ru/articles/845068/)
 
 ## Linux
 
@@ -767,195 +524,13 @@
 - Пикабу / [Разработчики массово отказываются от собственных движков](https://pikabu.ru/story/razrabotchiki_massovo_otkazyivayutsya_ot_sobstvennyikh_dvizhkov_12368544)  *12 февраля 2025*
 - Игромания / [Творец Minecraft посоветовал всем разработчикам создавать собственные движки](https://www.igromania.ru/news/146519/tvorets-minecraft-posovetoval-vsem-razrabotchikam-sozdavat-sobstvennyie-dvizhki/)
 
-## [Unreal Engine](https://www.unrealengine.com/)
-
-- [Tech Blogs](https://www.unrealengine.com/en-US/feed/tech-blog)
-   - [Procedural music generation with Quartz](https://www.unrealengine.com/en-US/tech-blog/procedural-music-generation-with-quartz)
-- Wikipedia
-   - [Category:Unreal Engine games](https://en.wikipedia.org/wiki/Category:Unreal_Engine_games)
-   - [Epic Games Store](https://en.wikipedia.org/wiki/Epic_Games_Store)
-- [Epic Dev](https://dev.epicgames.com/en-US/home)
-   - [Documentation](https://dev.epicgames.com/documentation/)
-      - [Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/)
-         - [Visibility and Occlusion Culling](https://dev.epicgames.com/documentation/en-us/unreal-engine/visibility-and-occlusion-culling-in-unreal-engine)
-            - [Precomputed Visibility Volumes](https://dev.epicgames.com/documentation/en-us/unreal-engine/precomputed-visibility-volumes-in-unreal-engine)
-   - [Epic Developer Community](https://dev.epicgames.com/community/)
-      - [Learning](https://dev.epicgames.com/community/learning)
-- [Unreal Engine Documentation](https://docs.unrealengine.com/)
-   - [Using Live Coding to recompile Unreal Engine Applications at Runtime](https://docs.unrealengine.com/5.0/en-US/using-live-coding-to-recompile-unreal-engine-applications-at-runtime/)
-- [Tom Looman](https://www.tomlooman.com/)
-   - [YouTube](https://www.youtube.com/c/TomLooman1)
-      - [Unreal Engine / Developing a C++ Gameplay Framework with Tom Looman](https://www.youtube.com/watch?v=YKhcN8NkIYY)
-   - [GitHub](https://github.com/tomlooman)
-- [UE Casts](https://uecasts.com/)
-   - [Unreal Engine 5 Introduction - Unreal Engine 5 Live Reload](https://uecasts.com/courses/unreal-engine-5-introduction/episodes/unreal-engine-5-live-reload)
-- [unrealcommunity.wiki](https://unrealcommunity.wiki/)
-- [Epic MegaGrants](https://www.unrealengine.com/en-US/megagrants)  *Apply For Funding to Enhance the UE Open Source Community*
-- [UE Marketplace - Store of UE Assets for Games and 3D Rendering](https://www.unrealengine.com/marketplace/en-US/store)
-- [JetBrains](https://www.youtube.com/@JetBrainsTV) / [Unreal Engine](https://www.youtube.com/playlist?list=PLQ176FUIyIUZhmCUKcooR_HTcQLve5ofB)
-- [The Game Dev Channel](https://www.youtube.com/@thegamedevchannel3063) / [Unreal City Building Game](https://www.youtube.com/playlist?list=PLFYGCCDpMHmHJwhIRY6qNumAts--W8bTy)
-- YouTube / [Microsoft Visual Studio](https://www.youtube.com/@visualstudio) / [Build Unreal Engine Games In C++ Faster](https://www.youtube.com/watch?v=c4gUOLbD7kU&ab_channel=MicrosoftVisualStudio)
-- DTF / [Unreal Engine 5: Почему его переоценивают и что с ним не так](https://dtf.ru/u/1787010-bolmer/2961185-unreal-engine-5-pochemu-ego-pereocenivayut-i-chto-s-nim-ne-tak)
-- Coursera
-   - [Epic Games Game Design Professional Certificate](https://www.coursera.org/professional-certificates/epic-games-game-design-professional-certificate)
-      - App2top.ru / [Epic Games запустила образовательный курс по гейм-дизайну](https://app2top.ru/news/epic-games-zapustila-obrazovatel-ny-j-kurs-po-gejm-dizajnu-222333.html)
-- Хабр
-   - [Пишем кастомную физику для брелков в Unreal Engine](https://habr.com/ru/articles/901188/)
-- [Culling in UE4/UE5 (Precomputed Visibility Volumes, and Cull Distance Volumes)](https://www.chrismccole.com/blog/culling-in-ue4ue5) by *Chris McCole*
-- ITC.ua / [Unreal Engine 1: движок, сделавший 3D-игры по-настоящему "нереальными"](https://itc.ua/articles/unreal-engine-1-dvyzhok-sdelavshyj-3d-ygry-po-nastoyashhemu-nerealnymy/)
-
-### Pixel Streaming
-
-- [Web browser-based Unreal Engine 3D Thanks to Pixel Streaming, you don't need to own pricey hardware or install software to interact with your 3D Unreal Engine apps in real-time and experience high quality 3D in your browser.](https://www.linkedin.com/posts/hashambashir_3d-aws-cloudcomputing-activity-7220134001842237440-o5Sw/)
-- [Pixel Streaming allows users to interact with hashtag#Unreal apps through the web browser. No need to install anything on desktop or mobile. Just send a web link to someone, and they can access the app.](https://www.linkedin.com/posts/thegabmeister_unrealengine-unreal-aws-activity-7207818240759132160-Izzd/)
-
-### 3
-
-- ITC.ua / [Unreal Engine 3: как игровой движок изменил индустрию 2000-х](https://itc.ua/articles/unreal-engine-3-kak-ygrovoj-dvyzhok-yzmenyl-yndustryyu-2000-h/)
-
-### 4
-
-- [**Beginning Unreal Engine 4 Blueprints Visual Scripting. Using C++: From Beginner to Pro**](https://link.springer.com/book/10.1007/978-1-4842-6396-9#about) by *Satheesh Pv* - 165 pages
-- [**Unreal Engine 4 Game Development Quick Start Guide. Programming professional 3D games with Unreal Engine 4**](https://www.packtpub.com/product/unreal-engine-4-game-development-quick-start-guide/9781789950687) by *Rachel Cordone* - 202 pages
-- [**Learning C++ by Creating Games with UE4. Learn C++ programming with a fun, real-world application that allows you to create your own games!**](https://www.packtpub.com/product/learning-c-by-creating-games-with-ue4/9781784396572) by *William Sherif* - 342 pages
-- **[Unreal Engine 4.X By Example](https://www.packtpub.com/product/unreal-engine-4x-by-example/9781785885532)** by *Benjamin Carnall* - 506 pages
-
-### 5
-
-- **[Elevating Game Experiences with Unreal Engine 5](https://www.packtpub.com/product/elevating-game-experiences-with-unreal-engine-5-second-edition/9781803239866)** by *Gonçalo Marques, Devin Sherry, David Pereira, Hammad Fozi* - 760 pages
-- [Nanite Teacher’s Guide](https://www.unrealengine.com/en-US/blog/download-the-new-nanite-teacher-s-guide)
-   - [PDF](https://cdn2.unrealengine.com/nanite-for-educators-and-students-2-b01ced77f058.pdf)
-- 80.lv
-   - [80 Level Digest: Getting Started with Gamedev in Unreal Engine 5](https://80.lv/articles/80-level-digest-getting-started-with-game-development-in-unreal-engine-5/)
-   - [Learn How To Create A Souls-Like Game In Unreal Engine 5](https://80.lv/articles/tutorial-full-souls-like-game-in-unreal-engine-5/)
-- YouTube
-   - Gorka Games / [How to Create a Souls-Like Game in Unreal Engine 5 - Full Course](https://www.youtube.com/watch?v=Hs2sM7eFf6Q)
-- Udemy
-   - [How To Create A First Person Shooter In Unreal Engine 5](https://www.udemy.com/course/how-to-create-a-first-person-shooter-in-unreal-engine/)
-- [retopology tool for Unreal Engine 5](https://www.linkedin.com/posts/ayattache_retopology-unrealengine-gamedev-ugcPost-7236587794180034560-XlLM/) by *Ayoub Attache*
-
-### 6
-
-- iXBT / [Движок Unreal Engine 6 появится в ближайшие годы? Босс Epic Games Тим Суини поделился виденьем будущего](https://ixbt.games/news/2025/05/01/dvizok-unreal-engine-6-poyavitsya-v-blizaisie-gody-boss-epic-games-tim-suini-podelilsya-videnem-budu.html)  *01 мая 2025*
-- Overclockers.ru / [Ключевым улучшением Unreal Engine 6 станет переход на многопоточную архитектуру](https://overclockers.ru/blog/Razg0n_blog/show/222867/Kljuchevym-uluchsheniem-Unreal-Engine-6-stanet-perehod-na-mnogopotochnuju-arhitekturu)  *6 май 2025*
-
-## Unity
-
-- Books
-   - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
-   - **[Unity 2017 Game Development Essentials](https://web.archive.org/web/20180611035303/https://www.packtpub.com/game-development/unity-2017-game-development-essentials-third-edition)** by *Tommaso Lintrami* - 672 pages
-   - **Game Development Patterns with Unity 2021. Explore practical game development using software design patterns and best practices in Unity and C#** by *David Baron*
-   - **[Game Development with Unity for .NET Developers. The ultimate guide to creating games with Unity and Microsoft Game Stack](https://www.packtpub.com/product/game-development-with-unity-for-net-developers/9781801078078)** by *Jiadong Chen* - 584 pages
-   - **[Unity Certified Programmer Exam Guide. Pass the Unity certification exam with the help of expert tips and techniques](https://www.packtpub.com/product/unity-certified-programmer-exam-guide-second-edition/9781803246215)** by *Philip Walker* - 766 pages
-   - **[Unity Game Optimization](https://www.packtpub.com/product/unity-game-optimization-third-edition/9781838556518)** by *Dr. Davide Aversa , Chris Dickinson* - 404 pages
-   - **[Introduction to Unity ML-Agents. Understand the Interplay of Neural Networks and Simulation Space Using the Unity ML-Agents Package](https://link.springer.com/book/10.1007/978-1-4842-8998-3)** by *Dylan Engelbrecht* - 204 pages
-- [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
-   - [Physics](https://docs.unity3d.com/Manual/PhysicsSection.html)
-      - [Built-in 3D Physics](https://docs.unity3d.com/Manual/PhysicsOverview.html)
-         - [Collision](https://docs.unity3d.com/Manual/collision-section.html)
-            - [Continuous collision detection (CCD)](https://docs.unity3d.com/Manual/ContinuousCollisionDetection.html)
-- Unity Blog
-   - [Multiplayer and networking](https://blog.unity.com/topic/multiplayer-and-networking)
-   - [Games](https://blog.unity.com/games)
-   - [Build your live game in a single modular platform with Unity Gaming Services](https://blog.unity.com/games/build-your-live-game-in-a-single-modular-platform-with-unity-gaming-services)
-- [Unity Learn platform / Courses & tutorials in game design, VR, AR, & Real-time 3D](https://learn.unity.com)
-- The Unity Shaders Bible
-   - [Twitter (@ushadersbible)](https://twitter.com/ushadersbible)
-- [GitHub / Unity Technologies](https://github.com/Unity-Technologies)
-   - [Unity DOTS (Data Oriented Tech Stack) Samples repository](https://github.com/Unity-Technologies/EntityComponentSystemSamples)
-- [DOTS Bootcamp](https://unity.com/campaign/data-oriented-design-bootcamp)  *maximize your game’s performance.*
-- Reports
-   - [Unity Releases 2020 Gaming Benchmark Report, Revealing How the Pandemic Changed Player Behaviors](https://investors.unity.com/news/news-details/2021/Unity-Releases-2020-Gaming-Benchmark-Report-Revealing-How-the-Pandemic-Changed-Player-Behaviors/default.aspx)
-   - [The 2020 Mobile Game Monetization Report](https://create.unity.com/2020-mobile-game-monetization-report)
-   - [2021 Gaming Report](https://create.unity.com/2021-game-report)
-      - [Unity Blog / 2021 Gaming Report: Unity insights from 2020 and predicted trends for 2021](https://blog.unity.com/games/2021-gaming-report-unity-insights-from-2020-and-predicted-trends-for-2021)
-   - [The mobile gaming trends you need to know for 2022 and beyond](https://create.unity.com/mobile-gaming-trends-2022-e-book)
-- [Game Design & Development Certifications](https://unity.com/products/unity-certifications)
-   - [Программы сертификации в области дизайна и разработки игр](https://unity.com/ru/products/unity-certifications)
-- [SRP (Scriptable Render Pipeline)](https://unity.com/srp)  *lets you tailor the rendering process to your target platform so you can optimize performance for specific hardware.*
-   - [HDRP (HIGH DEFINITION RENDER PIPELINE)](https://unity.com/srp/High-Definition-Render-Pipeline)  *provides advanced 3D real-time rendering technologies optimized for PC (Windows/Mac/Linux/VR) and high-end consoles (PlayStation 4/5, Xbox One, Xbox One Series X and S).*
-- [How Shader Graph can be applied to your 2D or 3D game](https://unity.com/features/shader-graph)
-- YouTube
-   - [Unity](https://www.youtube.com/@unity)
-      - [Game Programming Patterns Tutorials](https://www.youtube.com/playlist?list=PLX2vGYjWbI0TmDVbWNA56NbKKUgyUAQ9i)
-         - [Level up your code with game programming patterns: Command pattern | Tutorial](https://www.youtube.com/watch?v=attURV3JWKQ)
-      - [Unity at GDC - A Data Oriented Approach to Using Component Systems](https://www.youtube.com/watch?v=p65Yt20pw0g) by *Mike Acton*
-   - [Unity 3D Platformer - Learn to Make a 3D Action Platformer!](https://www.youtube.com/playlist?list=PLiyfvmtjWC_V_H-VMGGAZi7n5E0gyhc37)
-   - [Create a Minimalist Infinite Defense Shooter Game in Unity](https://www.youtube.com/playlist?list=PLdUCtB5yHM-lxrUbtnprZlBFHLD4tDke9)
-- [Free Unity 3D Games Programming Course](https://www.homeandlearn.co.uk/games-programming/3d-games-programming.html)
-- [Makaka Games](https://makaka.org/) / [Unity Tutorials](https://makaka.org/unity-tutorials)
-   - [Unity Optimization Tips: Mobile & Desktop](https://makaka.org/unity-tutorials/optimization)
-   - [Best Game Assets in Store](https://makaka.org/unity-tutorials/best-unity-assets)
-- [Using finite state machines to build scalable player controllers](https://michaelbitzos.com/devblog/fsm-player-controllers) by *Michael Bitzos*
-- Хабр / [Unity](https://habr.com/ru/hubs/unity/articles/)
-   - [Кликер на Unity с использованием нейросети для генерации графики](https://habr.com/ru/articles/823684/)
-   - [О графике в Unity: Графический конвейер](https://habr.com/ru/articles/927304/)
-- 80.lv
-   - [Unity Launches Megacity Metro, A New Multiplayer Game Sample](https://80.lv/articles/unity-launches-megacity-metro-a-new-multiplayer-game-sample/)  *Learn how to build multiplayer experiences with ECS and Unity Gaming Services by downloading the company's new game sample.*
-- [trained an AI to manipulate a ragdoll and walk. It then confronts the player through a sword fight](https://paulbellon-serre.fr/project/aitournament)
-- [Unity DOTS Character Controller](https://www.vertexfragment.com/ramblings/unity-dots-character-controller/) by *Steven Sell*
-- [How to Create a Simple Player Controller Using Unity](https://henryegloff.com/how-to-create-a-simple-player-controller-using-unity/) by *Henry Egloff*
-- Toptal.com / [Unity MVC Tutorial: Level Up Your Game Development with MVC](https://www.toptal.com/unity-unity3d/unity-with-mvc-how-to-level-up-your-game-development)
-- GameDeveloper.com / [Quickly Learn to Create Isometric Games Like Clash of Clans or AOE](https://www.gamedeveloper.com/business/quickly-learn-to-create-isometric-games-like-clash-of-clans-or-aoe)
-- [proyecto26/RestClient](https://github.com/proyecto26/RestClient)  *🦄 A Promise based REST and HTTP client for Unity 🎮*
-- [Unity Physics in 60 seconds](https://www.linkedin.com/posts/peter-m-2a0427145_unity3d-gamedev-unitytips-activity-7361006890018861056-9aNJ/)
-- Хабр / [На защите GameDev'a: статический анализ и Unity](https://habr.com/ru/companies/pvs-studio/articles/932356/)
-- freeCodeCamp / [Create a simple MMO Game in Unity](https://www.freecodecamp.org/news/create-a-simple-mmo-game-in-unity/)  *A Massively Multiplayer Online game is a video game where tons of players can interact in one virtual world. And in this course, Beau teaches you how to build your own MMO game. You'll power it with the Unity game engine, write scripts to control player movement in C#, & use SpacetimeDB to manage player data.*
-- [How to build a Hex Grid Placement system](https://www.linkedin.com/posts/peter-m-2a0427145_unitytips-unity3d-gamedevelopment-activity-7355948841679892483-sq-_/)
-- Хабр / [Стоит ли изучать движок Unity в 2026 году](https://habr.com/ru/companies/ggsel/articles/988250/)
-
-## Godot
-
-- [Открыты исходные тексты игрового движка Godot](http://www.opennet.ru/opennews/art.shtml?num=39053)
-- [Godot Docs](https://docs.godotengine.org/)
-   - [Scripting](https://docs.godotengine.org/en/stable/tutorials/scripting/index.html)
-      - [GDScript](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html)  *is a high-level, dynamically typed programming language used to create content.*
-- [«Всё есть сцена»](https://twitter.com/TimSweeneyEpic/status/545695228922183681)
-- [Visual Shader Editor is back](https://godotengine.org/article/visual-shader-editor-back)  *(allows creating shaders using nodes and connections, instead of typing code)*
-- [an open-source app to learn @godotengine's GDScript programming language right in your browser.](https://gdquest.github.io/learn-gdscript/)
-- [Godot Editor (Beta) arrives to the Play Store](https://godotengine.org/article/android_godot_editor_play_store_beta_release/)
-- Books
-   - **[Game Development with Blender and Godot. Leverage the combined power of Blender and Godot for building a point-and-click adventure game](https://www.packtpub.com/product/game-development-with-blender-and-godot/9781801816021)** by *Kumsal Obuz* - 330 pages
-   - **[Procedural Generation in Godot. Learn to Generate Enjoyable Content for Your Games](https://link.springer.com/book/10.1007/978-1-4842-8795-8)** by *Christopher Pitt* - 253 pages
-- freeCodeCamp.org / [#GODOT](https://www.freecodecamp.org/news/tag/godot/)
-   - [Learn to Create a 3D RPG Game with Godot](https://www.freecodecamp.org/news/learn-to-create-a-3d-rpg-game-with-godot/)
-      - [LinkedIn](https://www.linkedin.com/posts/free-code-camp_learn-to-create-a-3d-rpg-game-with-godot-activity-7209918837935210496-0gMc/)
-- Phoronix / [Proposed "LibGodot" Lets You Embed Godot Game Engine Into Other Apps](https://www.phoronix.com/news/LibGodot-Proposed-Embed-Game)
-- Google Play
-   - [Godot Editor 3](https://play.google.com/store/apps/details?id=org.godotengine.editor.v3)
-   - [Godot Editor 4](https://play.google.com/store/apps/details?id=org.godotengine.editor.v4)
-- GameDevAcademy.org / [Godot 4 Tutorial - How To Set Up A 2D Player Controller](https://gamedevacademy.org/godot-2d-player-tutorial/)
-- [Hengo](https://hengoscript.com/)  *Godot Visual Script*
-   - [Henrique-Henrique/Hengo](https://github.com/Henrique-Henrique/Hengo)
-   - App2top.ru / [Инструмент по визуальному скриптингу для Godot появился в открытом доступе на GitHub](https://app2top.ru/news/instrument-po-vizual-nomu-skriptingu-dlya-godot-poyavilsya-v-otkry-tom-dostupe-na-github-223575.html)
-- Хабр / [Сделать 10 игр на Godot. От Pong до Portal. И вот итог](https://habr.com/ru/articles/880904/)
-- [r/godot](https://www.reddit.com/r/godot/)
-   - [Godot only uses one core of the cpu.](https://www.reddit.com/r/godot/comments/1en59cw/godot_only_uses_one_core_of_the_cpu/)
-- [godotengine/godot-roadmap](https://web.archive.org/web/20240127095829/https://github.com/godotengine/godot-roadmap)  *Documentation of the features that will be implemented*
-- [MysteriousMilk/Godot.Composition](https://github.com/MysteriousMilk/Godot.Composition)  *This library provides an approach for doing composition in Godot.*
-- Blender Studio / Blog / [Our Workflow with Blender and Godot](https://studio.blender.org/blog/our-workflow-with-blender-and-godot/)
-- Skillbox Media / [Godot Engine: что это за игровой движок и как он работает](https://skillbox.ru/media/gamedev/chto-takoe-godot-engine-i-kak-rabotaet-etot-dvizhok/)
-- Хабр / [Представлен открытый проект Godot Pixel Renderer (Godot Pixel Studio)](https://habr.com/ru/news/935850/)
-
 ## [The Mirror](https://www.themirror.space/)
 
 - [REST API for every object in world](https://youtu.be/hXPaH3ptZrQ?t=434)
 
-## Roblox
-
-- **Coding Roblox Games Made Easy. The ultimate guide to creating games with Roblox Studio and Lua programming** by *Zander Brumbaugh*
-- **[Mastering Roblox Coding](https://www.packtpub.com/product/mastering-roblox-coding/9781801814041)** by *Mark Kiepe* - 424 pages
-- [С 11 лет разрабатывает игры. Его игры посещают миллионы пользователей по всему миру.](https://www.tiktok.com/@adilet_nogoibaev_/video/7337686047020698888)
-
 ## Amazon Lumberyard
 
 - [Lumberyard C++ API Reference](https://docs.aws.amazon.com/lumberyard/latest/apireference/)
-
-## NVIDIA
-
-- NVIDIA Developer
-   - [Tools for Game Engines](https://developer.nvidia.com/game-engines)
-   - [Game Development Tools, SDKs, and Partner Engines](https://developer.nvidia.com/industries/game-development)
 
 ## Autodesk
 
@@ -980,37 +555,6 @@
       - [Stingray](https://www.autodesk.com/products/stingray)
          - [Help](https://help.autodesk.com/view/Stingray/ENU/)
 
-## Apple
-
-- [**3D Apple Games by Tutorials**](https://www.raywenderlich.com/store/3d-ios-games-by-tutorials) by *Chris Language* - 462 pages
-- [Apple Developer Documentation / GameplayKit](https://developer.apple.com/documentation/gameplaykit)
-   - [GameplayKit Programming Guide: About GameplayKit](https://developer.apple.com/library/archive/documentation/General/Conceptual/GameplayKit_Guide/index.html#//apple_ref/doc/uid/TP40015172)
-
-## Google
-
-- [Google for Games](https://games.withgoogle.com/)
-   - [Solutions](https://games.withgoogle.com/solutions/)
-      - Create great games
-         - [Design](https://games.withgoogle.com/solutions/create-great-games/design/)
-
-## [SDL (Simple DirectMedia Layer)](https://www.libsdl.org/)  *is a cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D.*
-
-- [Wikipedia](https://en.wikipedia.org/wiki/Simple_DirectMedia_Layer)
-- [GitHub](https://github.com/libsdl-org/SDL)
-- [SDL Language Bindings](https://www.libsdl.org/languages.php)
-
-### PySDL *(pure Python wrapper around the SDL2, SDL2_mixer, SDL2_image, SDL2_ttf, and SDL2_gfx libraries)*
-
-- [GitHub](https://github.com/py-sdl/)
-
-## [SFML (Simple and Fast Multimedia Library)](https://www.sfml-dev.org/)  *provides a simple interface to the various components of your PC, to ease the development of games and multimedia applications.*
-
-- [Wikipedia](https://en.wikipedia.org/wiki/Simple_and_Fast_Multimedia_Library)
-- [GitHub](https://github.com/SFML/SFML)
-- [**SFML Essentials. A fast-paced, practical guide to building functionally enriched 2D games using the core concepts of SFML**](https://www.packtpub.com/product/sfml-essentials/9781784397326) by *Milcho G. Milchev* - 156 pages
-- [**C++ Game Development By Example. Learn to build games and graphics with SFML, OpenGL, and Vulkan using C++ programming**](https://www.packtpub.com/product/c-game-development-by-example/9781789535303) by *Siddharth Shekar* - 420 pages
-- **[SFML Game Development](https://www.packtpub.com/product/sfml-game-development/9781849696845)** by *Artur Moreira , Henrik Vogelius Hansson , Jan Haller* - 296 pages
-
 ## LibGDX
 
 - **[Learning Libgdx Game Development](https://www.packtpub.com/product/learning-libgdx-game-development/9781782166047)** by *Andreas Oehlke* - 388 pages
@@ -1028,18 +572,6 @@
 
 - [MonoGame.Extended: Extensions to make MonoGame more awesome](https://www.monogameextended.net/)
    - [GitHub](https://github.com/craftworkgames/MonoGame.Extended)
-
-## [Cocos Engine](https://www.cocos.com/en/)
-
-- [Cocos Creator](https://www.cocos.com/en/creator) *is a content creation-focused, scripted, component-based and data-driven game development tool.*
-- [Cocos2dx](https://www.cocos.com/en/cocos2dx) *is the original choice for open-source game developers used by mobile phone, web, and PC game developers for over ten years.*
-- [Cocos Store](https://store.cocos.com/)  *game assets, plugins, and game source codes.*
-- [LinkedIn](https://www.linkedin.com/company/cocos-technologies)
-   - [Did you know that games developed with Cocos Creator can be found across various gaming platforms? App Store, Google Play, WeChat, QQ, Douyin (TikTok China), Facebook, YouTube, Discord, Poki, Armor Games, Gamepix, Y8 Games, and so on.](https://www.linkedin.com/posts/cocos-technologies_did-you-know-that-games-developed-with-cocos-activity-7226234515692642304-N1OQ/)
-   - [3D SLG mini-game developed with Cocos Creator](https://www.linkedin.com/posts/cocos-technologies_amazing-this-3d-slg-mini-game-developed-activity-7242379168632463362-sS0G/)
-- Каково это, сделать игру на китайском движке Cocos Creator 3?
-   - [DTF](https://dtf.ru/gamedev/3069584-kakovo-eto-sdelat-igru-na-kitaiskom-dvizhke-cocos-creator-3)
-   - [Хабр](https://habr.com/ru/articles/849546/)
 
 ## [Pygame](https://www.pygame.org/)  *is a set of Python modules designed for writing video games.*
 
@@ -1191,13 +723,6 @@
 
 - [GitHub](https://github.com/castle-engine/)
 
-## [GDevelop](https://gdevelop.io/)  *Free, Fast, Easy Game Engine - No-code, Lightweight*
-
-- [Game examples](https://gdevelop.io/game-example)
-   - [Isometric game](https://gdevelop.io/game-example/free/isometric-game)
-- Google Play / [GDevelop - 2D/3D game maker](https://play.google.com/store/apps/details?id=io.gdevelop.ide)
-- [How To Make A Game on an Android Phone or Tablet](https://gdevelop.io/page/how-to-make-a-game-on-android)
-
 ## [GameMaker.io](https://gamemaker.io/)  *2D Game engine*
 
 - [Tutorials](https://gamemaker.io/en/tutorials)
@@ -1208,14 +733,6 @@
 # [Flax Engine](https://flaxengine.com/)
 
 - [FlaxEngine/FlaxEngine](https://github.com/FlaxEngine/FlaxEngine)  *multi-platform 3D game engine*
-
-# [Nau Engine](https://nauengine.org/)
-
-- [GitHub](https://github.com/NauEngine)
-- ВКонтакте / [Nau Engine](https://vk.com/nauengine) / [Nau Engine: взгляд под капот. Ядро движка](https://vk.com/@-220611591-nau-engine-vzglyad-pod-kapot-yadro-dvizhka)
-- Хабр / [Nau Engine](https://habr.com/ru/companies/nau_engine/profile/) / [Nau Engine: взгляд под капот. Ядро движка](https://habr.com/ru/companies/nau_engine/articles/848238/)
-- PVS-Studio
-   - [Первая часть исследования Nau Engine](https://pvs-studio.ru/ru/blog/posts/cpp/1221/)
 
 # [Claw Engine](https://bearheadstudio.ru/claw_engine)
 
@@ -1233,13 +750,6 @@
 # [RPG Developer Bakin](https://rpgbakin.com/en/)
 
 - Shazoo / [Японский движок Bakin упрощает создание RPG в стиле HD-2D без программирования](https://shazoo.ru/2025/08/28/172213/iaponskii-dvizok-bakin-uproshhaet-sozdanie-rpg-v-stile-hd-2d-bez-programmirovaniia)
-
-# CryEngine
-
-- Overclockers.ru / [Краткий обзор игр на движке CryEngine](https://overclockers.ru/blog/wwr222/show/209725/Kratkij-obzor-igr-na-dvizhke-CryEngine)
-- iXBT
-   - [CryEngine не уступает UE5 даже без трассировки лучей, заговор против PS5](https://ixbt.games/news/2025/02/12/cryengine-ne-ustupaet-ue5-daze-bez-trassirovki-lucei-zagovor-protiv-ps5-samoe-interesnoe-za-11-fevra.html)  *12 февраля 2025*
-   - [CryEngine «уделывает» Unreal Engine 5 даже на старых процессорах. Digital Foundry исследовали Kingdom Come 2](https://ixbt.games/news/2025/02/21/cryengine-udelyvaet-unreal-engine-5-daze-na-staryx-processorax-digital-foundry-issledovali-kingdom-c.html)  *21 фев 2025*
 
 # Curriculum, roadmaps
 
@@ -1521,20 +1031,6 @@
 - [201flaviosilva-labs/Open-Source-Games](https://github.com/201flaviosilva-labs/Open-Source-Games)  *A list of popular/awesome video games. Any genre. Any platform. Any engine.*
 - r/gamedev / [Good resource on source code of old games?](https://www.reddit.com/r/gamedev/comments/b4e6ks/good_resource_on_source_code_of_old_games/)
 
-# 3D
-
-## Blender
-
-- Wikipedia
-   - [Blender Game Engine](https://en.wikipedia.org/wiki/Blender_Game_Engine)
-- [**Creating Game Environments in Blender 3D. Learn to Create Low Poly Game Environments**](https://link.springer.com/book/10.1007/978-1-4842-6174-3#about) by *Ezra Thess Mendoza Guevarra* - 243 pages
-- [**Building a Game with Unity and Blender. Learn how to build a complete 3D game using the industry-leading Unity game development engine and Blender, the graphics software that gives life to your ideas**](https://www.packtpub.com/product/building-a-game-with-unity-and-blender/9781785282140) by *Lee Zhi Eng* - 250 pages
-- DTF / [Gamedev: как рисовать игры?](https://dtf.ru/gamedev/1308578-gamedev-kak-risovat-igry)
-
-## Maya
-
-- [**Beginning 3D Game Assets Development Pipeline Learn to Integrate from Maya to Unity**](https://link.springer.com/book/10.1007/978-1-4842-7196-4#about) by *Nova Villanueva* - 315 pages
-
 # Glossary
 
 - [PlayStation's ultimate list of gaming terms](https://www.playstation.com/en-in/editorial/this-month-on-playstation/playstation-ultimate-gaming-glossary/)
@@ -1556,32 +1052,6 @@
 - CDC File Transfer (it's a way for syncing and streaming files from Windows to Linux)
    - [GamingOnLinux / Google open sourced CDC File Transfer from the ashes of Stadia](https://www.gamingonlinux.com/2023/01/google-open-sourced-cdc-file-transfer-from-the-ashes-of-stadia/)
    - [google/cdc-file-transfer: Tools for synching and streaming files from Windows to Linux](https://github.com/google/cdc-file-transfer)
-
-# Intel
-
-- [Twitter / Intel Gaming (@IntelGaming)](https://twitter.com/IntelGaming)
-- [Game Development](https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/overview.html)
-- [GameDev Technical Library](https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/documentation.html?s=Newest)
-
-# JetBrains
-
-- YouTube / [JetBrains](https://www.youtube.com/@JetBrainsTV)
-   - playlist
-      - [Game Development](https://www.youtube.com/playlist?list=PLQ176FUIyIUY4fBbJcEIYe18iqBpalbNo)
-      - [JetBrains GameDev Day Online 2022](https://www.youtube.com/playlist?list=PLQ176FUIyIUbWpW83t8IUGojnBaTDbmr4)
-      - [Three Webinars on Game Development](https://www.youtube.com/playlist?list=PLQ176FUIyIUaPYkKK0aGv3kmhYmGZTOe7)
-- [JetBrains](https://www.jetbrains.com/) / [Guide](https://www.jetbrains.com/guide/) / [Game Development](https://www.jetbrains.com/guide/gamedev/)
-
-# Amazon
-
-- [AWS for Games - Game Development Solutions in the Cloud to help you build, run, and grow your games.](https://aws.amazon.com/gametech/?sc_ichannel=ha&sc_icampaign=acq_awsblogsb&sc_icontent=gametech-resources)
-- [AWS for Games Blog](https://aws.amazon.com/ru/blogs/gametech/)
-- [LEARN ABOUT... / AWS for Games](https://aws.amazon.com/training/learn-about/game-tech/)
-   - [Learn step-by-step with an AWS for Games Learning Plan](https://explore.skillbuilder.aws/learn/public/catalog/view/5?ctldoc-catalog-0=se-%22AWS%20for%20Games%22)
-      - [Game Servers](https://explore.skillbuilder.aws/learn/public/learning_plan/view/1569/aws-for-games-learning-plan-game-servers)
-      - [Cloud Game Development](https://explore.skillbuilder.aws/learn/public/learning_plan/view/1570/aws-for-games-learning-plan-cloud-game-development)
-      - [Analytics](https://explore.skillbuilder.aws/learn/public/learning_plan/view/1620/aws-for-games-learning-plan-analytics)
-      - [Databases](https://explore.skillbuilder.aws/learn/public/learning_plan/view/1621/aws-for-games-learning-plan-databases)
 
 # CI/CD
 
@@ -1669,18 +1139,6 @@
 # Blockchain
 
 - **[Building Games with Ethereum Smart Contracts. Intermediate Projects for Solidity Developers](https://www.oreilly.com/library/view/building-games-with/9781484234921/)** by *Kedar Iyer, Chris Dannen* - 287 pages
-
-# Indie
-
-- LinkedIn / MY.GAMES / [INDIE GAMEDEV TOOLBOX](https://www.linkedin.com/posts/mygames_gamedev-tools-activity-7249660007116398595-lgPI/)
-- DTF
-   - [Инди](https://dtf.ru/indie)  *Истории из жизни инди-разработчиков.*
-      - [Как я подписал издательский контракт с разработчиком Crypt of the Necrodancer и лишился его за две недели до релиза](https://dtf.ru/indie/2756711-kak-ya-podpisal-izdatelskii-kontrakt-s-razrabotchikom-crypt-of-the-necrodancer-i-lishilsya-ego-za-dve-nedeli-do-reliza)
-- iXBT.com
-   - [Как рождаются игры: инди-студии и творчество. То, что недоступно крупным издателям](https://ixbt.games/articles/2023/12/19/pervicnyi-bulyon-kak-rozdaetsya-zizn-v-igrovoi-industrii.html)  *19 дек 2023*
-   - [Взлёт инди-игр или парадокс соврменной игровой индустрии](https://www.ixbt.com/live/games/vzlet-indi-igr-ili-paradoks-sovrmennoy-igrovoy-industrii.html)  *12 июня 2024*
-   - [Как инди-игры убивают игровую индустрию](https://www.ixbt.com/live/games/kak-indi-igry-ubivayut-igrovuyu-industriyu.html)  *15 января 2025*
-   - [«Вернём игры игрокам». Инди-разработчик выступил против гигантов](https://ixbt.games/news/2025/07/14/vernyom-igry-igrokam-indi-razrabotcik-vystupil-protiv-gigantov.html)  *2025/07/14*
 
 # From scratch, reinventing a wheel
 
