@@ -11,6 +11,8 @@
 - [studio structure](https://www.linkedin.com/posts/sergeivasjuk_stop-blaming-your-team-the-real-problem-activity-7399401606166847488-TpzX/)
 - Хабр / [12 популярных мифов про геймдев и игровую графику](https://habr.com/ru/companies/ggsel/articles/986634/)
 - The GitHub Blog / [Beyond the engine: 10 open source projects shaping how games actually get made](https://github.blog/open-source/gaming/beyond-the-engine-10-open-source-projects-shaping-how-games-actually-get-made/)
+- freeCodeCamp.org
+   - [How to Improve Your Programming Skills by Building Games](https://www.freecodecamp.org/news/improve-your-programming-skills-by-building-games/)
 
 # Books
 
