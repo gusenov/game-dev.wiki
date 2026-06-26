@@ -11,7 +11,6 @@
 - [Freya Holmér](https://acegikmo.com/)
    - [YouTube](https://www.youtube.com/acegikmo)
       - [Math for Game Devs [2022]](https://www.youtube.com/playlist?list=PLImQaTpSAdsArRFFj8bIfqMk2X7Vlf3XF)
-- [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/)
 - **[Mathematics for Game Programming and Computer Graphics. Explore the essential mathematics for creating, rendering, and manipulating 3D virtual environments](https://www.packtpub.com/product/mathematics-for-game-programming-and-computer-graphics/9781801077330)** by *Penny de Byl* - 444 pages
 - [Alan Zucconi](https://www.alanzucconi.com/)
    - [A Gentle Primer on 2D Rotations](https://www.alanzucconi.com/2016/02/03/2d-rotations/)
@@ -23,3 +22,7 @@
       - [Introduction to A*](http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html)
 - [Red Blob Games](https://www.redblobgames.com/)  *interactive visual explanations of math and algorithms, using motivating examples from computer games.*
 - [Game-related blog](https://simblob.blogspot.com/) by *Amit Patel*
+
+# Books
+
+- [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/)
