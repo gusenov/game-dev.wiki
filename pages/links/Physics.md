@@ -35,6 +35,10 @@
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)  *A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West.*
 - [What makes game physics so satisfying to watch?](https://www.linkedin.com/posts/muzahidmaruf_what-makes-game-physics-so-satisfying-to-activity-7375177667177869313-NeOe) by *Muzahid Maruf*
 
+# Box3D
+
+- [erincatto/box3d](https://github.com/erincatto/box3d)  *Box3D is a 3D physics engine for games*
+
 # KawaiiPhysics
 
 - [pafuhana1213/KawaiiPhysics](https://github.com/pafuhana1213/KawaiiPhysics)  *Simple Pseudo Physics for UnrealEngine4 & 5*
