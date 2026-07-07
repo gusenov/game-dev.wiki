@@ -20,3 +20,4 @@
    - [Inverse Kinematics in 2D - Part 1](https://www.alanzucconi.com/2018/05/02/ik-2d-1/)
    - [Inverse Kinematics in 3D](https://www.alanzucconi.com/2020/09/14/inverse-kinematics-in-3d/)
 - AshOfGods.com / [Техника ротоскопирования](https://ashofgods.com/ru/news-ru/kickstarter_upd4/)
+- [I wanted to build the video game my 8-year-old self would have loved.](https://www.linkedin.com/posts/jscastro_in-2024-i-asked-my-wife-to-record-me-boxing-ugcPost-7479965165669666816-GtSa/)
