@@ -12,6 +12,9 @@
 - Хабр
    - [UX и ограничения памяти: как принципы геймдева помогают проектировать интерфейсы](https://habr.com/ru/companies/bitrix/articles/928270/)
    - [Визуальный шум в игровых интерфейсах](https://habr.com/ru/articles/977464/)
+   - [Как нарезать графику для игровых интерфейсов, чтобы они не мылились, не пикселили и тянулись без швов](https://habr.com/ru/articles/983472/)
    - Почему игровой GUI пишут заново (Sergei Kushnirenko)
       - [Ч.1](https://habr.com/ru/articles/1039592/)
       - [Ч.2](https://habr.com/ru/articles/1041522/)
+- Игромания / [Что не так с азиатским UI/UX — недружелюбные интерфейсы восточных игр](https://www.igromania.ru/article/34014/chto-ne-tak-s-aziatskim-uiux-nedruzhelyubnyie-interfejsyi-vostochnyih-igr/)
+- Skillbox Media / [Как создаётся UX/UI-дизайн в играх и зачем он нужен: разбор на примере Warface](https://skillbox.ru/media/design/kak-sozdaetsya-ux-ui-dizayn-v-igrah-i-zachem-on-nuzhen-razbor-na-primere-warface/)

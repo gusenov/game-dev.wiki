@@ -30,3 +30,7 @@
 # Word
 
 - 3ДНьюс / [Энтузиаст портировал Doom прямо в документ Word — игра работает хорошо, но звука нет](https://3dnews.ru/1116976/entuziast-portiroval-doom-pryamo-v-dokument-word-igra-rabotaet-horosho-no-zvuka-net)
+
+# SQL
+
+- Хабр / [Представлен проект DOOMQL (SELECT * FROM HELL) — Doom в SQLite](https://habr.com/ru/news/1060504/)

@@ -11,6 +11,8 @@
    - [«Вернём игры игрокам». Инди-разработчик выступил против гигантов](https://ixbt.games/news/2025/07/14/vernyom-igry-igrokam-indi-razrabotcik-vystupil-protiv-gigantov.html)  *2025/07/14*
    - [Как стать инди-разработчиком в 40+ лет без опыта и образования](https://www.ixbt.com/live/games/mozhno-li-stat-indi-razrabotchikom-v-40-let-bez-opyta-i-obrazovaniya.html)  *2 апреля 2026*
 - Хабр
+   - [Как выбрать идею для инди-игры и не потратить годы впустую](https://habr.com/ru/companies/miip/articles/984922/)
    - [Как стать инди-разработчиком в 40+ лет без опыта и образования](https://habr.com/ru/articles/1022950/)
 - STOPGAME
    - [Рассказ, как я стал инди-разработчиком игр в 43 года без образования или какого-либо опыта.](https://stopgame.ru/blogs/topic/120521/rasskaz_kak_ya_stal_indi_razrabotchikom_igr_v_43_goda_bez_obrazovaniya_ili_kakogo_libo_opyta)
+   - [Инди-геймдев как образ жизни: честный разговор о цене мечты](https://stopgame.ru/blogs/topic/121501/indi_geymdev_kak_obraz_zhizni_chestnyy_razgovor_o_cene_mechty)

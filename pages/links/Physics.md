@@ -38,6 +38,7 @@
 # Box3D
 
 - [erincatto/box3d](https://github.com/erincatto/box3d)  *Box3D is a 3D physics engine for games*
+- Shazoo / [Создатель движка Box2D анонсировал открытый физический движок Box3D для 3D-игр](https://shazoo.ru/2026/07/03/186629/sozdatel-dvizka-box2d-anonsiroval-otkrytyi-fiziceskii-dvizok-box3d-dlia-3d-igr)
 
 # KawaiiPhysics
 

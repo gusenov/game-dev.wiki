@@ -62,3 +62,5 @@
 - freeCodeCamp / [Create a simple MMO Game in Unity](https://www.freecodecamp.org/news/create-a-simple-mmo-game-in-unity/)  *A Massively Multiplayer Online game is a video game where tons of players can interact in one virtual world. And in this course, Beau teaches you how to build your own MMO game. You'll power it with the Unity game engine, write scripts to control player movement in C#, & use SpacetimeDB to manage player data.*
 - [How to build a Hex Grid Placement system](https://www.linkedin.com/posts/peter-m-2a0427145_unitytips-unity3d-gamedevelopment-activity-7355948841679892483-sq-_/)
 - Хабр / [Стоит ли изучать движок Unity в 2026 году](https://habr.com/ru/companies/ggsel/articles/988250/)
+- Shazoo / [Unity показала игру на своём движке, работающую внутри Unreal Engine](https://shazoo.ru/2026/07/22/187608/unity-pokazala-igru-na-svoem-dvizke-rabotaiushhuiu-vnutri-unreal-engine)
+- Playground.ru / [Unity позволит создавать полноценные игры с помощью текстовых команд](https://www.playground.ru/misc/news/unity_pozvolit_sozdavat_polnotsennye_igry_s_pomoschyu_tekstovyh_komand-1825084)

@@ -10,3 +10,4 @@
 - 4PDA
    - [Исследование: фанаты Counter-Strike принимают решения быстрее прочих](https://4pda.to/2025/02/24/439004/issledovanie_fanaty_counter_strike_prinimayut_resheniya_bystree_prochikh_gejmerov/)
    - [Настоящая эпидемия. Создатель Counter-Strike оценил масштаб проблемы с читерами в играх](https://4pda.to/2025/06/01/442583/nastoyaschaya_epidemiya_sozdatel_counter_strike_otsenil_masshtab_problemy_s_chiterami_v_igrakh/)
+- Playground.ru / [Разработчик воссоздал гибрид Counter-Strike и Portal с помощью новой нейросети Kimi K3 всего за 3 доллара](https://www.playground.ru/counter-strike/news/razrabotchik_vossozdal_gibrid_counter_strike_i_portal_s_pomoschyu_novoj_nejroseti_kimi_k3_vsego_za_3_dollara-1860123)

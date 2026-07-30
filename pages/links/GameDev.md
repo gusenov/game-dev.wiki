@@ -31,6 +31,7 @@
       - [Часть 2: Монетизация](https://habr.com/ru/articles/911238/)
       - [Часть 3: Аукцион](https://habr.com/ru/articles/913876/)
    - [Как «по-быстрому» сделанная игра затянула меня в геймдев на 20 лет и какие выводы я из этого сделал](https://habr.com/ru/articles/927338/)
+   - [История геймдева: как игроки влияли на индустрию, а бизнес — на игроков и что происходит сейчас](https://habr.com/ru/companies/ru_mts/articles/993030/)
 
 # Today
 
@@ -224,6 +225,7 @@
 - Quora / [Am I insane for using SolidWorks to design 3D objects for my game?](https://www.quora.com/Am-I-insane-for-using-SolidWorks-to-design-3D-objects-for-my-game)
 - [Visibility Volumes](https://www.linkedin.com/posts/oskar-schramm_the-quake-inspired-trick-that-devs-forgot-activity-7316407216402538496-AjTn/) by *Oskar Schramm*
 - iXBT / [Почему графика в играх не становится лучше](https://www.ixbt.com/live/games/pochemu-grafika-v-igrah-ne-stanovitsya-luchshe.html)  *15 мая 2025*
+- Shazoo / [Разработчики игр поделились секретами дешёвых графических трюков – от фальшивой воды до сменяющихся текстур](https://shazoo.ru/2026/02/09/179364/razrabotciki-igr-podelilis-sekretami-desevyx-graficeskix-triukov-ot-falsivoi-vody-do-smeniaiushhixsia-tekstur)
 
 # Pixel Art
 
@@ -983,7 +985,9 @@
    - [100 тысяч долларов на первой игре в Steam в 16 лет. Инди-разработчик рассказал, как пришёл к успеху](https://ixbt.games/news/2024/10/23/100-tysyac-dollarov-na-pervoi-igre-v-steam-v-16-let-indi-razrabotcik-rasskazal-kak-prisyol-k-uspexu.html)
    - [Инвестиции в игровую индустрию. Краткий обзор ценных бумаг](https://www.ixbt.com/live/crypto/igrovye-kompanii-kak-dolya-investicionnogo-portfelya-vo-chto-stoit-vlozhitsya.html)  *4 октября 2023*
    - [Нестандартная инди-игра за $7 заработала больше AAA-продуктов за $70. Чарт продаж Steam подтверждает запрос на оригинальные идеи](https://ixbt.games/news/2024/10/22/indi-igra-za-7-zarabotala-bolse-futbola-ea-sports-fc-25-i-cod-black-ops-6-valve-nazvala-samye-prodav.html)  *2024/10/22*
+   - [Выпустил игру в Steam и заработал «минус 150 тысяч рублей». Разработчик рассказал про ошибки с запуском Trailer Park Tycoon](https://ixbt.games/news/2025/10/13/vypustil-igru-v-steam-i-poterial-150-tysiac-rublei-razrabotcik-rasskazal-pro-osibki-s-zapuskom-traile.html)  *2025/10/13*
    - [Valve с 336 сотрудниками заработала 17 млрд долларов. Как ей это удалось?](https://ixbt.games/news/2025/11/23/valve-s-336-sotrudnikami-zarabotala-17-mlrd-dollarov-kak-ei-eto-udaetsia.html)  *2025/11/23*
+   - [Создатель GTA V рассказал, что ничего не заработал с успеха игры, хотя работал по 80 часов в неделю](https://ixbt.games/news/2026/07/24/sozdatel-gta-v-rasskazal-cto-ne-polucil-procent-s-pribyli-igry-xotia-rabotal-po-80-casov-v-nedeliu.html)  *2026/07/24*
 - Overclockers.ru
    - [Сооснователи Rockstar Братья Хаузеры вошли в топ-5 самых богатых разработчиков игр Великобритании](https://overclockers.ru/blog/amogus54/show/175087/Brat-ya-Hauzery-iz-Rockstar-voshli-v-top-5-samyh-bogatyh-razrabotchikov-igr-Velikobritanii)
    - [Выручка инди-игр в Steam сравнялась с доходами ААА-проектов впервые в истории](https://overclockers.ru/blog/amogus54/show/185936/Vyruchka-indi-igr-v-Steam-sravnyalas-s-dohodami-AAA-proektov-vpervye-v-istorii)

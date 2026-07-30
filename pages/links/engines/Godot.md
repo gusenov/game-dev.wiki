@@ -30,3 +30,7 @@
 - Blender Studio / Blog / [Our Workflow with Blender and Godot](https://studio.blender.org/blog/our-workflow-with-blender-and-godot/)
 - Skillbox Media / [Godot Engine: что это за игровой движок и как он работает](https://skillbox.ru/media/gamedev/chto-takoe-godot-engine-i-kak-rabotaet-etot-dvizhok/)
 - Хабр / [Представлен открытый проект Godot Pixel Renderer (Godot Pixel Studio)](https://habr.com/ru/news/935850/)
+
+# Critique
+
+- iXBT / [Почему игровой движок Godot Engine непригоден для разработки перспективных проектов](https://overclockers.ru/blog/Hard-Workshop/show/248918/Pochemu-Godot-Engine-neprigoden-dlya-razrabotki-perspektivnyh-proektov-i-igr)

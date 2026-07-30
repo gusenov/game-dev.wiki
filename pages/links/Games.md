@@ -308,6 +308,7 @@
    - [Как сделать 3D шутер на JavaScript за пару дней](https://habr.com/ru/articles/164003/)
    - [Как мы написали самый¹ быстрый 2.5D шутерный движок за историю человечества и как он работает](https://habr.com/ru/articles/904680/)
 - YouTube / [(COMPLETE) How to Make a Shooter Game in Scratch](https://www.youtube.com/playlist?list=PLYXukbXFJeKumTPNnFQGjryeJ-ZboM3gU)
+- «Код» — журнал «Яндекс Практикума» / [Claude Opus 5 создал полноценный шутер с одного промта](https://thecode.media/claude-opus-5-sozdal-polnocennyj-shuter-s-odnogo-promta/)
 
 - [Counter Strike](games/Counter%20Strike.md)
 

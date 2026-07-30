@@ -70,3 +70,4 @@
 
 - iXBT / [Движок Unreal Engine 6 появится в ближайшие годы? Босс Epic Games Тим Суини поделился виденьем будущего](https://ixbt.games/news/2025/05/01/dvizok-unreal-engine-6-poyavitsya-v-blizaisie-gody-boss-epic-games-tim-suini-podelilsya-videnem-budu.html)  *01 мая 2025*
 - Overclockers.ru / [Ключевым улучшением Unreal Engine 6 станет переход на многопоточную архитектуру](https://overclockers.ru/blog/Razg0n_blog/show/222867/Kljuchevym-uluchsheniem-Unreal-Engine-6-stanet-perehod-na-mnogopotochnuju-arhitekturu)  *6 май 2025*
+- Код / [Epic Games рассказала об Unreal Engine 6: новый движок с ИИ и поддержкой Claude и Codex](https://thecode.media/epic-games-ob-unreal-engine-6-novyj-dvizhok-s-ii-i-podderzhkoj-claude/)  *18.06.2026*
