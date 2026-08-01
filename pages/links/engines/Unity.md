@@ -64,3 +64,4 @@
 - Хабр / [Стоит ли изучать движок Unity в 2026 году](https://habr.com/ru/companies/ggsel/articles/988250/)
 - Shazoo / [Unity показала игру на своём движке, работающую внутри Unreal Engine](https://shazoo.ru/2026/07/22/187608/unity-pokazala-igru-na-svoem-dvizke-rabotaiushhuiu-vnutri-unreal-engine)
 - Playground.ru / [Unity позволит создавать полноценные игры с помощью текстовых команд](https://www.playground.ru/misc/news/unity_pozvolit_sozdavat_polnotsennye_igry_s_pomoschyu_tekstovyh_komand-1825084)
+- [Introducing live code iteration!](https://www.linkedin.com/posts/introducing-live-code-iteration-change-ugcPost-7485741012682813440-c5Xo/)  *Change gameplay code and see it live at runtime in development builds. No more lengthy rebuilds. Modify values or add logic, hit save, and see updates instantly on your device.*

@@ -158,6 +158,7 @@
 - iXBT
    - [Новая революция от Илона Маска: видеоигры будущего от Grok Imagine уже в 2026 году](https://www.ixbt.com/news/2025/08/10/grok-imagine-2026.html)
 - Хабр / [Google выпустила генератор ИИ-миров — и обрушила акции игровых компаний](https://habr.com/ru/news/991186/)  *31 янв 2026*
+- [I Don't Write the Code. I Don't Even Play the Games.](https://www.linkedin.com/posts/pavelignatov_aiagents-liveops-gamedev-ugcPost-7487373727953752064-nY7g/)
 
 ## Midjourney
 

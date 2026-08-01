@@ -1,3 +1,7 @@
+# Courses
+
+- 80.lv / [Master Godot 4 For Free With Over 50 Hours Of Game Development Courses](https://80.lv/articles/master-godot-4-for-free-with-over-50-hours-of-game-development-courses)
+
 # misc.
 
 - [Открыты исходные тексты игрового движка Godot](http://www.opennet.ru/opennews/art.shtml?num=39053)
@@ -30,6 +34,7 @@
 - Blender Studio / Blog / [Our Workflow with Blender and Godot](https://studio.blender.org/blog/our-workflow-with-blender-and-godot/)
 - Skillbox Media / [Godot Engine: что это за игровой движок и как он работает](https://skillbox.ru/media/gamedev/chto-takoe-godot-engine-i-kak-rabotaet-etot-dvizhok/)
 - Хабр / [Представлен открытый проект Godot Pixel Renderer (Godot Pixel Studio)](https://habr.com/ru/news/935850/)
+- Shazoo / [Движок Godot настолько крут, что вы можете программировать на нём при помощи шумеро-аккадской клинописи или египетских иероглифов](https://shazoo.ru/2026/07/31/188150/dvizok-godot-nastolko-krut-cto-vy-mozete-programmirovat-na-nem-pri-pomoshhi-sumero-akkadskoi-klinopisi)
 
 # Critique
 
