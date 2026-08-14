@@ -10,3 +10,4 @@
 - ITC.ua / [Quake Engine: как один движок стал культовой 3D-революцией](https://itc.ua/articles/quake-engine-pervaya-3d-revolyutsyya-y-tehnologycheskyj-kult/)
 - [How Michael Abrash doubled Quake framerate](https://fabiensanglard.net/quake_asm_optimizations/index.html)
    - Хабр / [Как Майкл Абраш удвоил скорость Quake](https://habr.com/ru/articles/1000200/)
+- [How 1999 Quake 3 Teaches Elite Software Engineering](https://www.youtube.com/watch?v=NeLkxuzCssA)
