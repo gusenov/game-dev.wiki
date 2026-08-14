@@ -3,6 +3,7 @@
 - Хабр
    - [К 30-летнему юбилею DOOM: как два садиста, психопат и мормон создали одну из величайших игр в истории?](https://habr.com/ru/companies/ruvds/articles/780374/)
 - Overclockers.ru / [Джон Кармак написал движок самого первого Doom в течение 28-часового кодинг-марафона](https://overclockers.ru/games/show/139145/dzhon-karmak-napisal-dvizhok-samogo-pervogo-doom-v-techenie-28-chasovogo-koding-marafona)
+- Skillbox Media / [Биография Джона Кармака: от Doom до строительства ракет и VR](https://blog.skillbox.kz/gejmdev/biografija-dzhona-karmaka-ot-doom-do-stroitelstva-raket-i-vr-skillbox-media/)
 
 # misc.
 

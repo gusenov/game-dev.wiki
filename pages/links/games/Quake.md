@@ -1,3 +1,10 @@
+# History
+
+- [How Quake ruined id Software.](https://x.com/ID_AA_Carmack/status/2069799283369345247)
+   - Хабр / [Сэнди Петерсен и Джон Кармак: как Quake сломал id Software](https://habr.com/ru/articles/1055380/)
+- DTF / [История Легенд. «Quake»](https://dtf.ru/games/2526745-istoriya-legend-quake)
+- пикабу / [История разработки Quake (часть №1)⁠⁠](https://pikabu.ru/story/istoriya_razrabotki_quake_chast_1_11646699)
+
 # misc.
 
 - [Linux Quake HOWTO](https://www.opennet.ru/docs/HOWTO/Quake-HOWTO.html)
@@ -11,3 +18,8 @@
 - [How Michael Abrash doubled Quake framerate](https://fabiensanglard.net/quake_asm_optimizations/index.html)
    - Хабр / [Как Майкл Абраш удвоил скорость Quake](https://habr.com/ru/articles/1000200/)
 - [How 1999 Quake 3 Teaches Elite Software Engineering](https://www.youtube.com/watch?v=NeLkxuzCssA)
+
+# Wiki
+
+- [Quake](https://ru.wikipedia.org/wiki/Quake)
+   - Бо́льшую часть движка Quake написал Джон Кармак. Разработка игры была тяжёлой и привела к разладу между основателями id Software — Джон Ромеро и ряд других разработчиков после выхода игры покинули студию.
