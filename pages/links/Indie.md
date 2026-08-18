@@ -16,3 +16,6 @@
 - STOPGAME
    - [Рассказ, как я стал инди-разработчиком игр в 43 года без образования или какого-либо опыта.](https://stopgame.ru/blogs/topic/120521/rasskaz_kak_ya_stal_indi_razrabotchikom_igr_v_43_goda_bez_obrazovaniya_ili_kakogo_libo_opyta)
    - [Инди-геймдев как образ жизни: честный разговор о цене мечты](https://stopgame.ru/blogs/topic/121501/indi_geymdev_kak_obraz_zhizni_chestnyy_razgovor_o_cene_mechty)
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [Indiegame: Erwin's timewarp on Steam](https://www.youtube.com/playlist?list=PLboXykqtm8dwci5KynJQ-sBkAJBpHRK9X)

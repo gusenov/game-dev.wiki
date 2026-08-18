@@ -9,6 +9,9 @@
    - **[Unity Game Optimization](https://www.packtpub.com/product/unity-game-optimization-third-edition/9781838556518)** by *Dr. Davide Aversa , Chris Dickinson* - 404 pages
    - **[Introduction to Unity ML-Agents. Understand the Interplay of Neural Networks and Simulation Space Using the Unity ML-Agents Package](https://link.springer.com/book/10.1007/978-1-4842-8998-3)** by *Dylan Engelbrecht* - 204 pages
 - [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
+   - [Scenes](https://docs.unity3d.com/Manual/working-with-scenes.html)
+      - [Manage GameObjects in the Scene view](https://docs.unity3d.com/Manual/scenes-manage-gameobjects.html)
+         - [Scene view grid snapping](https://docs.unity3d.com/Manual/GridSnapping.html)
    - [Physics](https://docs.unity3d.com/Manual/PhysicsSection.html)
       - [Built-in 3D Physics](https://docs.unity3d.com/Manual/PhysicsOverview.html)
          - [Collision](https://docs.unity3d.com/Manual/collision-section.html)
@@ -41,6 +44,19 @@
       - [Unity at GDC - A Data Oriented Approach to Using Component Systems](https://www.youtube.com/watch?v=p65Yt20pw0g) by *Mike Acton*
    - [Unity 3D Platformer - Learn to Make a 3D Action Platformer!](https://www.youtube.com/playlist?list=PLiyfvmtjWC_V_H-VMGGAZi7n5E0gyhc37)
    - [Create a Minimalist Infinite Defense Shooter Game in Unity](https://www.youtube.com/playlist?list=PLdUCtB5yHM-lxrUbtnprZlBFHLD4tDke9)
+   - [MetalStorm Games](https://www.youtube.com/@MetalStormGames)
+      - [Free Unity Beginner Course](https://www.youtube.com/playlist?list=PLtO64ubTPsCNExi2uJi6zom0_CXa8ehdm)
+         - [026 - Grid Snapping](https://www.youtube.com/watch?v=8hpnwoRaB3c)
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [Unity-3D Assets](https://www.youtube.com/playlist?list=PLboXykqtm8dx2S73E6XLSIExpJas2k0Sn)
+      - [Unity Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dxhCV5SVn0N76jrdCo5HV2a)
+      - [3D games made with Unity](https://www.youtube.com/playlist?list=PLboXykqtm8dxOpj7F6DLQvAd71cd9q4x6)
+      - [UFPS Unity Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dzPyvqvju78VcIWJZXAQh1v)
+      - [Games made with Unity](https://www.youtube.com/playlist?list=PLboXykqtm8dy85jv_Rmv2aMVOo33MjGdC)
+      - [How to create a video game with Unity](https://www.youtube.com/playlist?list=PLboXykqtm8dzqBLxLNotEnGnt3vNIsA21)
+      - [Unity Low Poly Game Kit Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dynMisqs4_oKvAIZedixvtf)
+      - [Free Unity Assets](https://www.youtube.com/playlist?list=PLboXykqtm8dz6HWeymZxEviy0vsUhzliH)
+      - [Unity 3D Game Kit Tutorial](https://www.youtube.com/playlist?list=PLboXykqtm8dyX_ZVlHJKlRANyLytDj7oT)
 - [Free Unity 3D Games Programming Course](https://www.homeandlearn.co.uk/games-programming/3d-games-programming.html)
 - [Makaka Games](https://makaka.org/) / [Unity Tutorials](https://makaka.org/unity-tutorials)
    - [Unity Optimization Tips: Mobile & Desktop](https://makaka.org/unity-tutorials/optimization)
@@ -65,3 +81,9 @@
 - Shazoo / [Unity показала игру на своём движке, работающую внутри Unreal Engine](https://shazoo.ru/2026/07/22/187608/unity-pokazala-igru-na-svoem-dvizke-rabotaiushhuiu-vnutri-unreal-engine)
 - Playground.ru / [Unity позволит создавать полноценные игры с помощью текстовых команд](https://www.playground.ru/misc/news/unity_pozvolit_sozdavat_polnotsennye_igry_s_pomoschyu_tekstovyh_komand-1825084)
 - [Introducing live code iteration!](https://www.linkedin.com/posts/introducing-live-code-iteration-change-ugcPost-7485741012682813440-c5Xo/)  *Change gameplay code and see it live at runtime in development builds. No more lengthy rebuilds. Modify values or add logic, hit save, and see updates instantly on your device.*
+- [Alan Zucconi](https://www.alanzucconi.com/)
+   - [Unity](https://www.alanzucconi.com/category/unity/)
+      - [How to Snap to Grid in Unity3D](https://www.alanzucconi.com/2015/07/22/how-to-snap-to-grid-in-unity3d/)
+- reddit
+   - r/gamedev
+      - [How to snap to grid in Unity: a beginners' guide to editor customisation](https://www.reddit.com/r/gamedev/comments/3e6yvq/how_to_snap_to_grid_in_unity_a_beginners_guide_to/)

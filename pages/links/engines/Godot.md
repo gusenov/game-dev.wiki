@@ -35,6 +35,9 @@
 - Skillbox Media / [Godot Engine: что это за игровой движок и как он работает](https://skillbox.ru/media/gamedev/chto-takoe-godot-engine-i-kak-rabotaet-etot-dvizhok/)
 - Хабр / [Представлен открытый проект Godot Pixel Renderer (Godot Pixel Studio)](https://habr.com/ru/news/935850/)
 - Shazoo / [Движок Godot настолько крут, что вы можете программировать на нём при помощи шумеро-аккадской клинописи или египетских иероглифов](https://shazoo.ru/2026/07/31/188150/dvizok-godot-nastolko-krut-cto-vy-mozete-programmirovat-na-nem-pri-pomoshhi-sumero-akkadskoi-klinopisi)
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [Godot tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dwsSwt9Mc67clLIlvyL1ySW)
 
 # Critique
 

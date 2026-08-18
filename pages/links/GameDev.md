@@ -599,6 +599,9 @@
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Unigine)
 - [Oil Rush](https://en.wikipedia.org/wiki/Oil_Rush)  *компьютерная игра в жанре стратегии в реальном времени, разработанная компанией UNIGINE Corp.*
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [Unigine Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dwPAYcwUUGTLIIpS8zFw_Ui)
 
 ## Urho3D  *(free lightweight, cross-platform 2D and 3D game engine)*
 
@@ -1166,3 +1169,10 @@
 
 - iXBT.games / [Разработчик Overthrown убрал урон от падения из своей игры, чтобы доказать маме, что он может делать «все что угодно», потому что уже взрослый](https://ixbt.games/news/2024/09/17/razrabotcik-overthrown-ubral-uron-ot-padeniya-iz-svoei-igry-ctoby-dokazat-mame-cto-on-mozet-delat-vs.html)
 - [NOW where are you at on the game dev map?](https://www.linkedin.com/posts/richtaur_now-where-are-you-at-on-the-game-dev-map-activity-7359237347210612736-qcEm/)
+
+# Game Assets
+
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [3d game asset creation workflow](https://www.youtube.com/playlist?list=PLboXykqtm8dyMYptKj-tDeJSA2ljqG4_A)
+      - [Game Assets Creation Workflows](https://www.youtube.com/playlist?list=PLboXykqtm8dyrYc07rca4JB8Pknbg1sTJ)

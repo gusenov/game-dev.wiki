@@ -35,6 +35,13 @@
    - [Пишем кастомную физику для брелков в Unreal Engine](https://habr.com/ru/articles/901188/)
 - [Culling in UE4/UE5 (Precomputed Visibility Volumes, and Cull Distance Volumes)](https://www.chrismccole.com/blog/culling-in-ue4ue5) by *Chris McCole*
 - ITC.ua / [Unreal Engine 1: движок, сделавший 3D-игры по-настоящему "нереальными"](https://itc.ua/articles/unreal-engine-1-dvyzhok-sdelavshyj-3d-ygry-po-nastoyashhemu-nerealnymy/)
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [UE4  Unreal Engine Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dw2R3LL2G9opQijUnNUcKp8)
+      - [UE4 C++ Tutorial](https://www.youtube.com/playlist?list=PLboXykqtm8dzeQmW8ZgR4gVLUILM0sdVy)
+      - [Unreal Engine C++ Beginner Tutorial](https://www.youtube.com/playlist?list=PLboXykqtm8dwdsoq_1h0INwEt4yU7dfYL)
+      - [Unreal Engine Paragon Tutorial](https://www.youtube.com/playlist?list=PLboXykqtm8dxbZUUQvYHZjuK7rubCs_MJ)
+      - [FPS Games with Blender & UE4](https://www.youtube.com/playlist?list=PLboXykqtm8dxBXe963C_OM4et4dy7aOU9)
 
 # Pixel Streaming
 
