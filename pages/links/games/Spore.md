@@ -1,0 +1,4 @@
+- Wikipedia
+   - [Spore (2008 video game)](https://en.wikipedia.org/wiki/Spore_(2008_video_game))  *is a 2008 life simulation real-time strategy god game*
+- iXBT / [EA вспомнила о классической серии Spore, потерянной 16 лет назад](https://ixbt.games/news/2024/10/03/ea-vspomnila-o-klassiceskoi-serii-spore-poteryannoi-16-let-nazad.html)  *2024/10/03*
+   - *Spore - симулятор, в котором игрок создаёт и развивает собственное существо, от одноклеточного до галактического бога.*

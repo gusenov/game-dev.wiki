@@ -1,0 +1,10 @@
+- [Stardew Valley](https://www.stardewvalley.net/)
+- Wikipedia
+   - [Stardew Valley](https://en.wikipedia.org/wiki/Stardew_Valley)  *is a 2016 farm life simulation game developed by Eric "ConcernedApe" Barone.*
+- [r/StardewValley](https://www.reddit.com/r/StardewValley/)
+   - [How do you begin creating something like Stardew Valley?](https://www.reddit.com/r/StardewValley/comments/4acds9/how_do_you_begin_creating_something_like_stardew/)
+- Fungies.io / [How to make a Stardew Valley clone in GoDot](https://fungies.io/how-to-make-a-stardew-valley-clone-in-godot/)
+- freeCodeCamp / [Create Stardew Valley Using Python and Pygame](https://www.freecodecamp.org/news/create-stardew-valley-using-python-and-pygame/)
+- iXBT
+   - [Игрок запустил Stardew Valley 10 000 раз и получил неожиданное сообщение от разработчика](https://ixbt.games/news/2025/01/29/igrok-zapustil-stardew-valley-10-000-raz-i-polucil-neozidannoe-soobshhenie-ot-razrabotcika.html)
+- [Он делал игру один – 4,5 года по 12 часов в день](https://www.linkedin.com/posts/%D0%BE%D0%BD-%D0%B4%D0%B5%D0%BB%D0%B0%D0%BB-%D0%B8%D0%B3%D1%80%D1%83-%D0%BE%D0%B4%D0%B8%D0%BD-45-%D0%B3%D0%BE%D0%B4%D0%B0-%D0%BF%D0%BE-12-%D1%87%D0%B0%D1%81%D0%BE%D0%B2-share-7496128966530048000-zy3A/)

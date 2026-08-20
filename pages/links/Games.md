@@ -224,28 +224,14 @@
 - Wikipedia
    - [Life simulation game](https://en.wikipedia.org/wiki/Life_simulation_game)  *form a subgenre of simulation video games in which the player lives or controls one or more virtual characters (human or otherwise).*
 
-### Spore
-
-- Wikipedia
-   - [Spore (2008 video game)](https://en.wikipedia.org/wiki/Spore_(2008_video_game))  *is a 2008 life simulation real-time strategy god game*
-- iXBT / [EA вспомнила о классической серии Spore, потерянной 16 лет назад](https://ixbt.games/news/2024/10/03/ea-vspomnila-o-klassiceskoi-serii-spore-poteryannoi-16-let-nazad.html)  *2024/10/03*
-   - *Spore - симулятор, в котором игрок создаёт и развивает собственное существо, от одноклеточного до галактического бога.*
+- [Spore](games/Spore.md)
 
 ### Farm sim
 
 - Wikipedia
    - [Farm life sim](https://en.wikipedia.org/wiki/Farm_life_sim)  *are a subgenre of life simulation games which fuse social simulation, dating sim and farm simulation elements.*
 
-### [Stardew Valley](https://www.stardewvalley.net/)
-
-- Wikipedia
-   - [Stardew Valley](https://en.wikipedia.org/wiki/Stardew_Valley)  *is a 2016 farm life simulation game developed by Eric "ConcernedApe" Barone.*
-- [r/StardewValley](https://www.reddit.com/r/StardewValley/)
-   - [How do you begin creating something like Stardew Valley?](https://www.reddit.com/r/StardewValley/comments/4acds9/how_do_you_begin_creating_something_like_stardew/)
-- Fungies.io / [How to make a Stardew Valley clone in GoDot](https://fungies.io/how-to-make-a-stardew-valley-clone-in-godot/)
-- freeCodeCamp / [Create Stardew Valley Using Python and Pygame](https://www.freecodecamp.org/news/create-stardew-valley-using-python-and-pygame/)
-- iXBT
-   - [Игрок запустил Stardew Valley 10 000 раз и получил неожиданное сообщение от разработчика](https://ixbt.games/news/2025/01/29/igrok-zapustil-stardew-valley-10-000-raz-i-polucil-neozidannoe-soobshhenie-ot-razrabotcika.html)
+- [Stardew Valley](games/Stardew%20Valley.md)
 
 ## Business simulation, economic simulation, tycoon
 
