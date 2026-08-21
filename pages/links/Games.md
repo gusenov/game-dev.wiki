@@ -137,6 +137,13 @@
 - Чемпионат / [Какие видеоигры любят знаменитости — Илон Маск, Меган Фокс, Вин Дизель, Дрейк, Снуп Дог, Генри Кавилл](https://www.championat.com/cybersport/article-4421471-kakie-videoigry-lyubyat-znamenitosti-ilon-mask-megan-foks-vin-dizel-drejk-snup-dog-genri-kavill.html)
 - MenToday.ru / [Во что играют звезды? Любимые игры знаменитостей. Какие видеоигры любят знаменитости](https://www.mentoday.ru/fitness/news/znamenitosti-kotorye-igrayut-v-videoigry/)
 - DTF / [Во что играют актёры и актрисы Голливуда?](https://dtf.ru/games/1770134-vo-chto-igrayut-aktery-i-aktrisy-gollivuda)
+- goha.ru / [Воспоминания создателя Diablo: Дэвид Брейвик рассказал о любимых играх в своем Steam-аккаунте](https://www.goha.ru/vospominaniya-sozdatelya-diablo-devid-brejvik-rasskazal-o-lyubimyh-igrah-v-svoem-steam-akkaunte-40LRL1)
+   - Marvel Heroes  *супергеройский ARPG-экшен*
+   - No Man's Sky  *Космическая песочница от Hello Games*
+   - Minecraft  *создание масштабных автоматизированных механизмов*
+   - EverQuest  *классическая MMORPG*
+   - World of Warcraft
+   - самая худшая концовка среди всех игр, в которые сыграл Бреви, оказалась у олдовой RPG  Eye of the Beholder
 
 # Genres
 
