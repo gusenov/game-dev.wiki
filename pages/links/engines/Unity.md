@@ -1,6 +1,5 @@
-# misc.
+# Books
 
-- Books
    - [Unity Game Development Succinctly](https://www.syncfusion.com/ebooks/unity_game_development_succinctly)
    - **[Unity 2017 Game Development Essentials](https://web.archive.org/web/20180611035303/https://www.packtpub.com/game-development/unity-2017-game-development-essentials-third-edition)** by *Tommaso Lintrami* - 672 pages
    - **Game Development Patterns with Unity 2021. Explore practical game development using software design patterns and best practices in Unity and C#** by *David Baron*
@@ -8,6 +7,11 @@
    - **[Unity Certified Programmer Exam Guide. Pass the Unity certification exam with the help of expert tips and techniques](https://www.packtpub.com/product/unity-certified-programmer-exam-guide-second-edition/9781803246215)** by *Philip Walker* - 766 pages
    - **[Unity Game Optimization](https://www.packtpub.com/product/unity-game-optimization-third-edition/9781838556518)** by *Dr. Davide Aversa , Chris Dickinson* - 404 pages
    - **[Introduction to Unity ML-Agents. Understand the Interplay of Neural Networks and Simulation Space Using the Unity ML-Agents Package](https://link.springer.com/book/10.1007/978-1-4842-8998-3)** by *Dylan Engelbrecht* - 204 pages
+- Jettelly / [Unity 6 Editor Tools Essentials](https://jettelly.com/store/unity-editor-tools-essentials)
+   - [Interested in developing your own tools in Unity? 🛠️ Learn how to build custom inspectors, editor windows, and more with Unity 6 Editor Tools Essentials.](https://www.linkedin.com/posts/unity3d-gamedev-ugcPost-7502999516539699200-lzGC/)
+
+# misc.
+
 - [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
    - [Scenes](https://docs.unity3d.com/Manual/working-with-scenes.html)
       - [Manage GameObjects in the Scene view](https://docs.unity3d.com/Manual/scenes-manage-gameobjects.html)
