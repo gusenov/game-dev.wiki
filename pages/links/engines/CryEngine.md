@@ -1,4 +1,0 @@
-- Overclockers.ru / [Краткий обзор игр на движке CryEngine](https://overclockers.ru/blog/wwr222/show/209725/Kratkij-obzor-igr-na-dvizhke-CryEngine)
-- iXBT
-   - [CryEngine не уступает UE5 даже без трассировки лучей, заговор против PS5](https://ixbt.games/news/2025/02/12/cryengine-ne-ustupaet-ue5-daze-bez-trassirovki-lucei-zagovor-protiv-ps5-samoe-interesnoe-za-11-fevra.html)  *12 февраля 2025*
-   - [CryEngine «уделывает» Unreal Engine 5 даже на старых процессорах. Digital Foundry исследовали Kingdom Come 2](https://ixbt.games/news/2025/02/21/cryengine-udelyvaet-unreal-engine-5-daze-na-staryx-processorax-digital-foundry-issledovali-kingdom-c.html)  *21 фев 2025*
